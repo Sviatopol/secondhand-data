@@ -3287,8 +3287,8 @@
       "maps_url": "https://maps.app.goo.gl/Ywef1g1k1BnKUdh88",
       "update_day": null,
       "update_note": "Оновлення невідомо коли",
-      "network": null,
-      "lux_day": null,
+      "network": "EconomClass",
+      "lux_day": "Понеділок",
       "lat": 46.5863104,
       "lng": 30.7896774
     },
