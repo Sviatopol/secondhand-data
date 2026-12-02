@@ -2677,18 +2677,6 @@
       "lng": 23.967057
     },
     {
-      "id": 39,
-      "address": "вул. Широка, 81А (2 поверх)",
-      "city": "Львів",
-      "maps_url": "https://goo.gl/maps/sXoBnLBLWg5FDQdh9",
-      "update_day": "Понеділок",
-      "update_note": "раз на пʼять тижнів",
-      "network": null,
-      "lux_day": null,
-      "lat": 49.8413867,
-      "lng": 23.9687655
-    },
-    {
       "id": 40,
       "address": "вул. Шота Руставелі, 42",
       "city": "Львів",
