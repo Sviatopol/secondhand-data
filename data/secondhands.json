@@ -2345,10 +2345,10 @@
       "address": "вул. Наукова, 49а",
       "city": "Львів",
       "maps_url": "https://goo.gl/maps/XYVSceycMVBFHwsk9",
-      "update_day": "Понеділок",
+      "update_day": "Четвер",
       "update_note": null,
-      "network": null,
-      "lux_day": null,
+      "network": "Євро Секонд Хенд",
+      "lux_day": "П'ятниця",
       "lat": 49.8043137,
       "lng": 23.9891118
     },
