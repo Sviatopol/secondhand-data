@@ -345,7 +345,7 @@
       "maps_url": "https://maps.app.goo.gl/R7FXVo3ExBbaDm9F8",
       "update_day": "Понеділок",
       "update_note": "раз на пʼять тижнів",
-      "network": null,
+      "network": "Humana",
       "lux_day": null,
       "lat": 48.5236396,
       "lng": 35.0356636
@@ -5607,18 +5607,6 @@
       "lux_day": null,
       "lat": 48.9439356,
       "lng": 24.6998795
-    },
-    {
-      "id": 81,
-      "address": "вул. Івана Миколайчука, 16А",
-      "city": "Івано-Франківськ",
-      "maps_url": "https://maps.app.goo.gl/uh8sQ3g2iYdfpDwy9",
-      "update_day": "Субота",
-      "update_note": null,
-      "network": null,
-      "lux_day": null,
-      "lat": 48.9365218,
-      "lng": 24.7494971
     }
   ]
 }
