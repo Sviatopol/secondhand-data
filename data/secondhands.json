@@ -1123,18 +1123,6 @@
       "lng": 30.406413
     },
     {
-      "id": 107,
-      "address": "вул. Маршала Малиновського, 24/10",
-      "city": "Київ",
-      "maps_url": "https://maps.app.goo.gl/p7hCSsrKKR1XcGod6",
-      "update_day": "П'ятниця",
-      "update_note": null,
-      "network": null,
-      "lux_day": null,
-      "lat": 50.5007896,
-      "lng": 30.5011405
-    },
-    {
       "id": 108,
       "address": "вул. Маршала Тимошенка, 13А",
       "city": "Київ",
@@ -1541,18 +1529,6 @@
       "lux_day": "Вівторок",
       "lat": 50.5101306,
       "lng": 30.4995269
-    },
-    {
-      "id": 142,
-      "address": "просп. Оболонський, 52",
-      "city": "Київ",
-      "maps_url": "https://maps.app.goo.gl/FAvSeGUp6frvzWFF6",
-      "update_day": "Субота",
-      "update_note": null,
-      "network": null,
-      "lux_day": null,
-      "lat": 50.525961,
-      "lng": 30.5000476
     },
     {
       "id": 143,
