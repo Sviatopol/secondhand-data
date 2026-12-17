@@ -1,7 +1,7 @@
 {
   "Вінниця": [
     {
-      "id": 356,
+      "id": null,
       "address": "вул. Батозька, 21a",
       "city": "Вінниця",
       "maps_url": "https://maps.app.goo.gl/Pjf4pRzvjMefJ52V6",
@@ -13,7 +13,7 @@
       "lng": 28.5084573
     },
     {
-      "id": 357,
+      "id": null,
       "address": "вул. Замостянська, 34а",
       "city": "Вінниця",
       "maps_url": "https://maps.app.goo.gl/kKqxm8DYKnPj2EVK7",
@@ -25,7 +25,7 @@
       "lng": 28.4926736
     },
     {
-      "id": 358,
+      "id": null,
       "address": "вул. Келецька, 64а",
       "city": "Вінниця",
       "maps_url": "https://maps.app.goo.gl/r1a5L2amMP1hLvJbA",
@@ -37,7 +37,7 @@
       "lng": 28.4217586
     },
     {
-      "id": 359,
+      "id": null,
       "address": "вул. Келецька, 66",
       "city": "Вінниця",
       "maps_url": "https://maps.app.goo.gl/LguyToTjgvSp6JTQ6",
@@ -49,7 +49,7 @@
       "lng": 28.4191492
     },
     {
-      "id": 360,
+      "id": null,
       "address": "вул. Київська, 56",
       "city": "Вінниця",
       "maps_url": "https://maps.app.goo.gl/RB4CWdct4i8zXnNi9",
@@ -61,7 +61,7 @@
       "lng": 28.4778217
     },
     {
-      "id": 361,
+      "id": null,
       "address": "вул. Некрасова, 75",
       "city": "Вінниця",
       "maps_url": "https://maps.app.goo.gl/H6WPYUnmaERPauiq5",
@@ -73,7 +73,7 @@
       "lng": 28.5005881
     },
     {
-      "id": 362,
+      "id": null,
       "address": "вул. Пирогова, 23",
       "city": "Вінниця",
       "maps_url": "https://maps.app.goo.gl/wcv2cKgJFTr8zcCJ8",
@@ -85,7 +85,7 @@
       "lng": 28.4541875
     },
     {
-      "id": 363,
+      "id": null,
       "address": "вул. Пирогова, 31",
       "city": "Вінниця",
       "maps_url": "https://maps.app.goo.gl/1koYv4KeZqu6XVkp9",
@@ -97,7 +97,7 @@
       "lng": 28.4521759
     },
     {
-      "id": 364,
+      "id": null,
       "address": "вул. Пирогова, 9",
       "city": "Вінниця",
       "maps_url": "https://maps.app.goo.gl/qtGXeE5fbCvcfxKv5",
@@ -109,7 +109,7 @@
       "lng": 28.4566307
     },
     {
-      "id": 365,
+      "id": null,
       "address": "вул. Привокзальна 2/1",
       "city": "Вінниця",
       "maps_url": "https://maps.app.goo.gl/MvayTiAy9Lo8EAjFA",
@@ -121,7 +121,7 @@
       "lng": 28.5071975
     },
     {
-      "id": 366,
+      "id": null,
       "address": "вул. Привокзальна, 2/1",
       "city": "Вінниця",
       "maps_url": "https://maps.app.goo.gl/iWamQVdNsuixsANH7",
@@ -133,7 +133,7 @@
       "lng": 28.5079189
     },
     {
-      "id": 367,
+      "id": null,
       "address": "вул. Родіона Скалецького, 2/51",
       "city": "Вінниця",
       "maps_url": "https://maps.app.goo.gl/gegnde7C2wrhk87F6",
@@ -145,7 +145,7 @@
       "lng": 28.4473001
     },
     {
-      "id": 368,
+      "id": null,
       "address": "просп. Космонавтів, 36а",
       "city": "Вінниця",
       "maps_url": "https://maps.app.goo.gl/AkuRf3UBrAeA8KvK6",
@@ -157,7 +157,7 @@
       "lng": 28.4191993
     },
     {
-      "id": 372,
+      "id": null,
       "address": "просп. Космонавтів, 69",
       "city": "Вінниця",
       "maps_url": "https://maps.app.goo.gl/LbYnoeDcTTgCjvSr5",
@@ -169,7 +169,7 @@
       "lng": 28.4208759
     },
     {
-      "id": 369,
+      "id": null,
       "address": "просп. Коцюбинського, 32",
       "city": "Вінниця",
       "maps_url": "https://maps.app.goo.gl/pU5SovNoUXXQKEd18",
@@ -181,7 +181,7 @@
       "lng": 28.4984252
     },
     {
-      "id": 370,
+      "id": null,
       "address": "просп. Коцюбинського, 4",
       "city": "Вінниця",
       "maps_url": "https://maps.app.goo.gl/5Y7bsu6XuKfzyyj8A",
@@ -193,7 +193,7 @@
       "lng": 28.5081676
     },
     {
-      "id": 371,
+      "id": null,
       "address": "шосе Хмельницьке, 145",
       "city": "Вінниця",
       "maps_url": "https://maps.app.goo.gl/mS5KZxsMFJC8MBWp6",
@@ -207,7 +207,7 @@
   ],
   "Дніпро": [
     {
-      "id": 168,
+      "id": null,
       "address": "бульвар Слави, 5д",
       "city": "Дніпро",
       "maps_url": "https://maps.app.goo.gl/cPFwWrD89ZjCp6GK6",
@@ -219,7 +219,7 @@
       "lng": 35.070428
     },
     {
-      "id": 169,
+      "id": null,
       "address": "бульвар Театральний, 2",
       "city": "Дніпро",
       "maps_url": "https://maps.app.goo.gl/faCTQBrD8zzNes1q6",
@@ -231,7 +231,7 @@
       "lng": 35.0450721
     },
     {
-      "id": 170,
+      "id": null,
       "address": "бульвар Театральний, 3",
       "city": "Дніпро",
       "maps_url": "https://maps.app.goo.gl/kmwLMzTMbVnb7Yub9",
@@ -243,7 +243,7 @@
       "lng": 35.044709
     },
     {
-      "id": 171,
+      "id": null,
       "address": "бульвар Театральний, 5",
       "city": "Дніпро",
       "maps_url": "https://maps.app.goo.gl/koMG1pV4mosBo8rx9",
@@ -255,7 +255,7 @@
       "lng": 35.0446886
     },
     {
-      "id": 172,
+      "id": null,
       "address": "вул. 20-річчя Перемоги, 35, 2 поверх",
       "city": "Дніпро",
       "maps_url": "https://maps.app.goo.gl/BPreF81Uz9sXcSjVA",
@@ -267,7 +267,7 @@
       "lng": 35.1335034
     },
     {
-      "id": 173,
+      "id": null,
       "address": "вул. Академіка Образцова, 26",
       "city": "Дніпро",
       "maps_url": "https://maps.app.goo.gl/FcUEBhJ8A4BaYs2G8",
@@ -279,7 +279,7 @@
       "lng": 35.0578115
     },
     {
-      "id": 174,
+      "id": null,
       "address": "вул. Велика Діївська, 111Р, 1 поверх",
       "city": "Дніпро",
       "maps_url": "https://maps.app.goo.gl/ohFGb9SDgpR1y85D6",
@@ -291,7 +291,7 @@
       "lng": 34.926519
     },
     {
-      "id": 175,
+      "id": null,
       "address": "вул. Гагаріна, 23",
       "city": "Дніпро",
       "maps_url": "https://maps.app.goo.gl/8pDxwNZxQX67uw3N8",
@@ -303,7 +303,7 @@
       "lng": 35.060046
     },
     {
-      "id": 176,
+      "id": null,
       "address": "вул. Данила Галицького, 29",
       "city": "Дніпро",
       "maps_url": "https://maps.app.goo.gl/oQdNZcUFsaLyrofp7",
@@ -315,7 +315,7 @@
       "lng": 34.9385276
     },
     {
-      "id": 178,
+      "id": null,
       "address": "вул. Калинова, 78",
       "city": "Дніпро",
       "maps_url": "https://maps.app.goo.gl/vHc78TYVaBNXDyrB9",
@@ -327,7 +327,7 @@
       "lng": 35.0555307
     },
     {
-      "id": 179,
+      "id": null,
       "address": "вул. Комбрига Петрова, 3",
       "city": "Дніпро",
       "maps_url": "https://maps.app.goo.gl/JUDT1rRbKyxsjqM18",
@@ -339,7 +339,7 @@
       "lng": 35.0322657
     },
     {
-      "id": 180,
+      "id": null,
       "address": "вул. Марії Лисиченко, 21, 2 поверх",
       "city": "Дніпро",
       "maps_url": "https://maps.app.goo.gl/R7FXVo3ExBbaDm9F8",
@@ -351,7 +351,7 @@
       "lng": 35.0356636
     },
     {
-      "id": 181,
+      "id": null,
       "address": "вул. Михайла Грушевського, 1",
       "city": "Дніпро",
       "maps_url": "https://maps.app.goo.gl/YPCLCShXpw6G6EDu8",
@@ -363,7 +363,7 @@
       "lng": 35.0467428
     },
     {
-      "id": 182,
+      "id": null,
       "address": "вул. Новокримська, 2Л",
       "city": "Дніпро",
       "maps_url": "https://maps.app.goo.gl/L9D4Qj81Q9SsuCFX6",
@@ -375,7 +375,7 @@
       "lng": 35.0096364
     },
     {
-      "id": 183,
+      "id": null,
       "address": "вул. Панікахи, 34А",
       "city": "Дніпро",
       "maps_url": "https://maps.app.goo.gl/vVUVYyoxfd9KsTE97",
@@ -387,7 +387,7 @@
       "lng": 35.0264343
     },
     {
-      "id": 184,
+      "id": null,
       "address": "вул. Робоча, 164",
       "city": "Дніпро",
       "maps_url": "https://maps.app.goo.gl/HWCKQxTELjjNw9Jy7",
@@ -399,7 +399,7 @@
       "lng": 34.9999139
     },
     {
-      "id": 185,
+      "id": null,
       "address": "вул. Робоча, 64",
       "city": "Дніпро",
       "maps_url": "https://maps.app.goo.gl/vXHbYRrVGck1RNh78",
@@ -411,7 +411,7 @@
       "lng": 35.0054808
     },
     {
-      "id": 186,
+      "id": null,
       "address": "вул. Робоча, 91",
       "city": "Дніпро",
       "maps_url": "https://maps.app.goo.gl/gfv4TqauWzDvkxRA9",
@@ -423,7 +423,7 @@
       "lng": 34.9982595
     },
     {
-      "id": 189,
+      "id": null,
       "address": "вул. Тополина, 1",
       "city": "Дніпро",
       "maps_url": "https://maps.app.goo.gl/yjjRMA6TqMtiLmDJA",
@@ -435,7 +435,7 @@
       "lng": 35.0314537
     },
     {
-      "id": 187,
+      "id": null,
       "address": "вул. Тітова, 21",
       "city": "Дніпро",
       "maps_url": "https://maps.app.goo.gl/jDxreuqC1BMCyDDn9",
@@ -447,7 +447,7 @@
       "lng": 35.0070053
     },
     {
-      "id": 188,
+      "id": null,
       "address": "вул. Тітова, 31",
       "city": "Дніпро",
       "maps_url": "https://maps.app.goo.gl/5va3BHQWXJH7Qbsf9",
@@ -459,7 +459,7 @@
       "lng": 35.0002021
     },
     {
-      "id": 190,
+      "id": null,
       "address": "вул. Шмідта, 111",
       "city": "Дніпро",
       "maps_url": "https://maps.app.goo.gl/w6fRbzwAWi2WxSzE7",
@@ -471,7 +471,7 @@
       "lng": 35.0249136
     },
     {
-      "id": 191,
+      "id": null,
       "address": "вул. Шолохова, 7",
       "city": "Дніпро",
       "maps_url": "https://maps.app.goo.gl/pM9ZpvmaV83KVV127",
@@ -483,7 +483,7 @@
       "lng": 34.9875733
     },
     {
-      "id": 177,
+      "id": null,
       "address": "вул. Інженерна, 1",
       "city": "Дніпро",
       "maps_url": "https://maps.app.goo.gl/PtXWMyRsBNdm1i4o7",
@@ -495,7 +495,7 @@
       "lng": 35.0034622
     },
     {
-      "id": 192,
+      "id": null,
       "address": "Донецьке шосе, 7",
       "city": "Дніпро",
       "maps_url": "https://maps.app.goo.gl/xbQgaJjxzhN9Vip68",
@@ -507,7 +507,7 @@
       "lng": 34.9899358
     },
     {
-      "id": 193,
+      "id": null,
       "address": "провул. Парусний, 9",
       "city": "Дніпро",
       "maps_url": "https://maps.app.goo.gl/YUAsudaEmq8ZWbGj8",
@@ -519,7 +519,7 @@
       "lng": 34.9070154
     },
     {
-      "id": 194,
+      "id": null,
       "address": "провул. Фестивальний, 2",
       "city": "Дніпро",
       "maps_url": "https://maps.app.goo.gl/1qFjm9jPE7cAjtWo6",
@@ -531,7 +531,7 @@
       "lng": 35.0202203
     },
     {
-      "id": 195,
+      "id": null,
       "address": "просп. Гагаріна, 120",
       "city": "Дніпро",
       "maps_url": "https://maps.app.goo.gl/tfQJMHdB8EszKqR87",
@@ -543,7 +543,7 @@
       "lng": 35.0241742
     },
     {
-      "id": 196,
+      "id": null,
       "address": "просп. Гагаріна, 165",
       "city": "Дніпро",
       "maps_url": "https://maps.app.goo.gl/N3dhvy9C3chUh4hcA",
@@ -555,7 +555,7 @@
       "lng": 35.0290167
     },
     {
-      "id": 197,
+      "id": null,
       "address": "просп. Гагаріна, 29",
       "city": "Дніпро",
       "maps_url": "https://maps.app.goo.gl/8F9igPLQdMTnSZx97",
@@ -567,7 +567,7 @@
       "lng": 35.0602806
     },
     {
-      "id": 198,
+      "id": null,
       "address": "просп. Гагаріна, 29, 2 поверх",
       "city": "Дніпро",
       "maps_url": "https://maps.app.goo.gl/6bkyvjMoVrioYuig8",
@@ -579,7 +579,7 @@
       "lng": 35.0602806
     },
     {
-      "id": 199,
+      "id": null,
       "address": "просп. Героїв 13Л, 2 поверх",
       "city": "Дніпро",
       "maps_url": "https://maps.app.goo.gl/s33XykCPhZrp1XCf9",
@@ -591,7 +591,7 @@
       "lng": 35.0615489
     },
     {
-      "id": 200,
+      "id": null,
       "address": "просп. Героїв, 29",
       "city": "Дніпро",
       "maps_url": "https://maps.app.goo.gl/nr1fcWfTgqKcF7xcA",
@@ -603,7 +603,7 @@
       "lng": 35.0704512
     },
     {
-      "id": 201,
+      "id": null,
       "address": "просп. Миру, 12",
       "city": "Дніпро",
       "maps_url": "https://maps.app.goo.gl/6i8j6tUtsZ5wQ1zs7",
@@ -615,7 +615,7 @@
       "lng": 35.0182741
     },
     {
-      "id": 205,
+      "id": null,
       "address": "просп. Науки, 43",
       "city": "Дніпро",
       "maps_url": "https://maps.app.goo.gl/uNutD4iQnMvSH92u7",
@@ -627,7 +627,7 @@
       "lng": 35.058177
     },
     {
-      "id": 202,
+      "id": null,
       "address": "просп. Олександра Поля, 42",
       "city": "Дніпро",
       "maps_url": "https://maps.app.goo.gl/8vJ1JZ85QX3aKwuT7",
@@ -639,7 +639,7 @@
       "lng": 35.0240624
     },
     {
-      "id": 203,
+      "id": null,
       "address": "просп. Олександра Поля, 59",
       "city": "Дніпро",
       "maps_url": "https://maps.app.goo.gl/yMeqhFZqm1tYiJzv7",
@@ -651,7 +651,7 @@
       "lng": 35.0248555
     },
     {
-      "id": 204,
+      "id": null,
       "address": "просп. Слобожанський, 11",
       "city": "Дніпро",
       "maps_url": "https://maps.app.goo.gl/uoXuqQPJqQB9fPKh7",
@@ -665,7 +665,7 @@
   ],
   "Житомир": [
     {
-      "id": 324,
+      "id": null,
       "address": "вул. Велика Бердичівська, 28",
       "city": "Житомир",
       "maps_url": "https://maps.app.goo.gl/qnqkKbBj4Y8ZtWRg9",
@@ -677,7 +677,7 @@
       "lng": 28.6700846
     },
     {
-      "id": 325,
+      "id": null,
       "address": "вул. Велика Бердичівська, 56",
       "city": "Житомир",
       "maps_url": "https://maps.app.goo.gl/JqkxjdtZTi1iqhNC9",
@@ -689,7 +689,7 @@
       "lng": 28.6819349
     },
     {
-      "id": 326,
+      "id": null,
       "address": "вул. Велика Бердичівська, 62",
       "city": "Житомир",
       "maps_url": "https://maps.app.goo.gl/tBdaftz53JCUbfua7",
@@ -701,7 +701,7 @@
       "lng": 28.6824287
     },
     {
-      "id": 468,
+      "id": null,
       "address": "вул. Домбровського, 34",
       "city": "Житомир",
       "maps_url": "https://maps.app.goo.gl/mC99ywsDeJUcXrBk9",
@@ -713,7 +713,7 @@
       "lng": 28.65875709
     },
     {
-      "id": 328,
+      "id": null,
       "address": "вул. Київська, 102",
       "city": "Житомир",
       "maps_url": "https://maps.app.goo.gl/2RcGCEFL9HKH77Nf7",
@@ -725,7 +725,7 @@
       "lng": 28.6863587
     },
     {
-      "id": 329,
+      "id": null,
       "address": "вул. Київська, 20",
       "city": "Житомир",
       "maps_url": "https://maps.app.goo.gl/PRJvnsJdLzVW42Ev6",
@@ -737,7 +737,7 @@
       "lng": 28.664509
     },
     {
-      "id": 330,
+      "id": null,
       "address": "вул. Київська, 25",
       "city": "Житомир",
       "maps_url": "https://maps.app.goo.gl/SjPyuDJTBQ8Fm3FbA",
@@ -749,7 +749,7 @@
       "lng": 28.6660544
     },
     {
-      "id": 331,
+      "id": null,
       "address": "вул. Київська, 29",
       "city": "Житомир",
       "maps_url": "https://maps.app.goo.gl/P4HbmNaUfFgWrYa28",
@@ -761,7 +761,7 @@
       "lng": 28.6674753
     },
     {
-      "id": 332,
+      "id": null,
       "address": "вул. Київська, 87",
       "city": "Житомир",
       "maps_url": "https://maps.app.goo.gl/fE76cnieJnn2ALgv7",
@@ -773,7 +773,7 @@
       "lng": 28.6904742
     },
     {
-      "id": 333,
+      "id": null,
       "address": "вул. Небесної Сотні, 24",
       "city": "Житомир",
       "maps_url": "https://maps.app.goo.gl/ageLuz2ryHrRRuFf6",
@@ -785,7 +785,7 @@
       "lng": 28.6693055
     },
     {
-      "id": 467,
+      "id": null,
       "address": "вул. Покровська, 125,",
       "city": "Житомир",
       "maps_url": "https://maps.app.goo.gl/nxSTUxYXDGYE24TQ8",
@@ -797,7 +797,7 @@
       "lng": 28.65440197
     },
     {
-      "id": 334,
+      "id": null,
       "address": "вул. Театральна, 11",
       "city": "Житомир",
       "maps_url": "https://maps.app.goo.gl/Jq6w3M8KVV1F1Ycb9",
@@ -809,7 +809,7 @@
       "lng": 28.6617811
     },
     {
-      "id": 335,
+      "id": null,
       "address": "вул. Театральна, 2",
       "city": "Житомир",
       "maps_url": "https://maps.app.goo.gl/mDJvfUBBcEfsM8QB8",
@@ -821,7 +821,7 @@
       "lng": 28.659391
     },
     {
-      "id": 473,
+      "id": null,
       "address": "вул. Хлібна, 23 (Молочний павільйон, 2 поверх)",
       "city": "Житомир",
       "maps_url": "https://maps.app.goo.gl/9ZpZYmaWudcMHsSX8",
@@ -833,7 +833,7 @@
       "lng": 28.67323398
     },
     {
-      "id": 327,
+      "id": null,
       "address": "вул. Івана Кочерги, 6",
       "city": "Житомир",
       "maps_url": "https://maps.app.goo.gl/Byu4KzBF3BFARWoY6",
@@ -845,7 +845,7 @@
       "lng": 28.6712349
     },
     {
-      "id": 336,
+      "id": null,
       "address": "пл. Житній Ринок, 1",
       "city": "Житомир",
       "maps_url": "https://maps.app.goo.gl/HoJNHEzyMsADQYee7",
@@ -857,7 +857,7 @@
       "lng": 28.6729053
     },
     {
-      "id": 338,
+      "id": null,
       "address": "просп. Миру, 10",
       "city": "Житомир",
       "maps_url": "https://maps.app.goo.gl/ykK5dF8oHQ1ot8Fu9",
@@ -869,7 +869,7 @@
       "lng": 28.6347117
     },
     {
-      "id": 337,
+      "id": null,
       "address": "просп. Миру, 23",
       "city": "Житомир",
       "maps_url": "https://maps.app.goo.gl/dxs6N1fV8rh6NbfXA",
@@ -883,7 +883,7 @@
   ],
   "Київ": [
     {
-      "id": 87,
+      "id": null,
       "address": "бульвар Чоколівський, 21",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/UPtXZuEQTbf4do7g9",
@@ -895,7 +895,7 @@
       "lng": 30.4544559
     },
     {
-      "id": 88,
+      "id": null,
       "address": "вул. Авіаконструктора Антонова, 8",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/y5whGwSXqzzTpjg3A",
@@ -907,7 +907,7 @@
       "lng": 30.4533686
     },
     {
-      "id": 89,
+      "id": null,
       "address": "вул. Академіка Єфремова, 8",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/iCXwCvNk5EayfQEJ7",
@@ -919,7 +919,7 @@
       "lng": 30.354279
     },
     {
-      "id": 90,
+      "id": null,
       "address": "вул. Амвросія Бучми, 6А",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/4EqR9HmWyK7T11gr6",
@@ -931,7 +931,7 @@
       "lng": 30.6035441
     },
     {
-      "id": 91,
+      "id": null,
       "address": "вул. Андрія Малишка, 2",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/4jJW83tm3b5UNsk47",
@@ -943,7 +943,7 @@
       "lng": 30.6125992
     },
     {
-      "id": 92,
+      "id": null,
       "address": "вул. Андрія Малишка, 3А",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/ENSPiubma6qNkL1u5",
@@ -955,7 +955,7 @@
       "lng": 30.6131086
     },
     {
-      "id": 93,
+      "id": null,
       "address": "вул. Архітектора Ніколаєва, 7",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/Hg5gfU7BDXErMKAs8",
@@ -967,7 +967,7 @@
       "lng": 30.5948288
     },
     {
-      "id": 94,
+      "id": null,
       "address": "вул. Васильківська, 30",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/y8AWgNTe3wmQJvEy8",
@@ -979,7 +979,7 @@
       "lng": 30.4899192
     },
     {
-      "id": 95,
+      "id": null,
       "address": "вул. Васильківська, 6",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/CFFjyFsCFJvzNQ9T7",
@@ -991,7 +991,7 @@
       "lng": 30.5051487
     },
     {
-      "id": 96,
+      "id": null,
       "address": "вул. Василя Касіяна, 10Б",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/xigKsUU5hx7uViocA",
@@ -1003,7 +1003,7 @@
       "lng": 30.454564
     },
     {
-      "id": 97,
+      "id": null,
       "address": "вул. Василя Липківського, 18, 2 поверх",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/WPLvhkAvdrg5P9Nf6",
@@ -1015,7 +1015,7 @@
       "lng": 30.4843094
     },
     {
-      "id": 98,
+      "id": null,
       "address": "вул. Верхній Вал, 16а",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/5Ryb9SPdZFcbcnur9",
@@ -1027,7 +1027,7 @@
       "lng": 30.511407
     },
     {
-      "id": 99,
+      "id": null,
       "address": "вул. Вишгородська, 16",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/AiZREsixcb3UxRBVA",
@@ -1039,7 +1039,7 @@
       "lng": 30.452004
     },
     {
-      "id": 100,
+      "id": null,
       "address": "вул. Вишгородська, 46",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/hioVk7GNzFpwMDX6A",
@@ -1051,7 +1051,7 @@
       "lng": 30.4503204
     },
     {
-      "id": 101,
+      "id": null,
       "address": "вул. Генерала Потапова, 1/5",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/1dqAahc6nPppYGzf8",
@@ -1063,7 +1063,7 @@
       "lng": 30.3883021
     },
     {
-      "id": 102,
+      "id": null,
       "address": "вул. Героїв Дніпра, 34",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/Xf5NJ1AXM7EjQrmr8",
@@ -1075,7 +1075,7 @@
       "lng": 30.504601
     },
     {
-      "id": 103,
+      "id": null,
       "address": "вул. Героїв Севастополя, 36/1",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/9yJvhEnU1HXcPDoBA",
@@ -1087,7 +1087,7 @@
       "lng": 30.4228073
     },
     {
-      "id": 104,
+      "id": null,
       "address": "вул. Григоровича-Барського, 1, 2 поверх",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/5N7tANuY2TjqCfgc9",
@@ -1099,7 +1099,7 @@
       "lng": 30.3914357
     },
     {
-      "id": 105,
+      "id": null,
       "address": "вул. Данила Щербаківського, 47А",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/762MSUFmpdXedZNx9",
@@ -1111,7 +1111,7 @@
       "lng": 30.4055166
     },
     {
-      "id": 151,
+      "id": null,
       "address": "вул. Данила Щербаківського, 52",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/XgUgH781DEHcBMrPA",
@@ -1123,7 +1123,7 @@
       "lng": 30.406413
     },
     {
-      "id": 108,
+      "id": null,
       "address": "вул. Маршала Тимошенка, 13А",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/wnjEYF3Mohx9PXSS7",
@@ -1135,7 +1135,7 @@
       "lng": 30.4919418
     },
     {
-      "id": 109,
+      "id": null,
       "address": "вул. Миколи Кибальчича, 2А",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/teZuPZeFyAVpham86",
@@ -1147,7 +1147,7 @@
       "lng": 30.5997676
     },
     {
-      "id": 110,
+      "id": null,
       "address": "вул. Михайла Драгоманова, 17",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/mcsMK7thpx8CU5ju5",
@@ -1159,7 +1159,7 @@
       "lng": 30.6395114
     },
     {
-      "id": 112,
+      "id": null,
       "address": "вул. Олександра Архипенка, 2/12",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/T12YWYC8cVFedc2p7",
@@ -1171,7 +1171,7 @@
       "lng": 30.5080181
     },
     {
-      "id": 113,
+      "id": null,
       "address": "вул. Олександра Мишуги, 2, 2 поверх",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/Zxuw4cfdr9NfPa8TA",
@@ -1183,7 +1183,7 @@
       "lng": 30.641018
     },
     {
-      "id": 114,
+      "id": null,
       "address": "вул. Олени Теліги, 35",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/ojRe2bF1tESkHfSG7",
@@ -1195,7 +1195,7 @@
       "lng": 30.4512326
     },
     {
-      "id": 115,
+      "id": null,
       "address": "вул. Оленівська, 16/60",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/mqiCLNjfJN9KaEJj9",
@@ -1207,7 +1207,7 @@
       "lng": 30.504431
     },
     {
-      "id": 116,
+      "id": null,
       "address": "вул. Оноре де Бальзака, 66",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/KW6eKPgd7BHLj8R67",
@@ -1219,7 +1219,7 @@
       "lng": 30.608174
     },
     {
-      "id": 117,
+      "id": null,
       "address": "вул. Полуботка, 65",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/YG4hcoPmpm4A1AEh8",
@@ -1231,7 +1231,7 @@
       "lng": 30.6437543
     },
     {
-      "id": 118,
+      "id": null,
       "address": "вул. Раїси Окіпної, 4-Б",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/fgffz5nLv2JBLVK4A",
@@ -1243,7 +1243,7 @@
       "lng": 30.5937777
     },
     {
-      "id": 119,
+      "id": null,
       "address": "вул. Рональда Рейгана, 1",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/MNtvt8Q2tmwtWF8N7",
@@ -1255,7 +1255,7 @@
       "lng": 30.6062253
     },
     {
-      "id": 120,
+      "id": null,
       "address": "вул. Старовокзальна, 19",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/Z42r3t6LrRHeqCLu6",
@@ -1267,7 +1267,7 @@
       "lng": 30.4912408
     },
     {
-      "id": 121,
+      "id": null,
       "address": "вул. Татарська, 27",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/woCEuRP65XSZtAh56",
@@ -1279,7 +1279,7 @@
       "lng": 30.4858938
     },
     {
-      "id": 122,
+      "id": null,
       "address": "вул. Тулузи, 11",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/jDegHPqfseDUW2s96",
@@ -1291,7 +1291,7 @@
       "lng": 30.3777182
     },
     {
-      "id": 123,
+      "id": null,
       "address": "вул. Феодори Пушиної, 23",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/t35e5A43oDtouXKH9",
@@ -1303,7 +1303,7 @@
       "lng": 30.3628886
     },
     {
-      "id": 124,
+      "id": null,
       "address": "вул. Ярослава Івашкевича, 5",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/NQEwHhb8MkrLBoBu8",
@@ -1315,7 +1315,7 @@
       "lng": 30.4570176
     },
     {
-      "id": 106,
+      "id": null,
       "address": "вул. Івана Миколайчука, 13А",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/LMX6a5cttSXiGiyk8",
@@ -1327,7 +1327,7 @@
       "lng": 30.6038761
     },
     {
-      "id": 125,
+      "id": null,
       "address": "Петропавлівська Борщагівка, Київська обл.",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/3RaFq8PHhWP4AE9s7",
@@ -1339,7 +1339,7 @@
       "lng": 30.3605784
     },
     {
-      "id": 126,
+      "id": null,
       "address": "пл. Львівська, 8а",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/TEtUJNQm8L9F7xwn7",
@@ -1351,7 +1351,7 @@
       "lng": 30.5059628
     },
     {
-      "id": 127,
+      "id": null,
       "address": "пл. Тараса Шевченка, 2",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/EYgdrGcBrV5KTdom6",
@@ -1363,7 +1363,7 @@
       "lng": 30.4492099
     },
     {
-      "id": 128,
+      "id": null,
       "address": "просп.  Валерія Лобановського, 35",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/ZwsBFn7EhWgHNDaC9",
@@ -1375,7 +1375,7 @@
       "lng": 30.4706162
     },
     {
-      "id": 469,
+      "id": null,
       "address": "просп. Академіка Глушкова, 31A",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/DjhM8X31ybr6ES62A",
@@ -1387,7 +1387,7 @@
       "lng": 30.45362116
     },
     {
-      "id": 129,
+      "id": null,
       "address": "просп. Академіка Палладіна, 23а",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/rx5Bpa7dX5RPTuVs5",
@@ -1399,7 +1399,7 @@
       "lng": 30.3545624
     },
     {
-      "id": 130,
+      "id": null,
       "address": "просп. Академіка Палладіна, 7а/4",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/aNwcEJ5GqRt4af9WA",
@@ -1411,7 +1411,7 @@
       "lng": 30.3553836
     },
     {
-      "id": 131,
+      "id": null,
       "address": "просп. Володимира Маяковського, 75/2",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/rsHcMkLHzwqq1PgU7",
@@ -1423,7 +1423,7 @@
       "lng": 30.6165609
     },
     {
-      "id": 132,
+      "id": null,
       "address": "просп. Георгія Гонгадзе, 20, 2 поверх",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/aySV1pAYGSRfVeno8",
@@ -1435,7 +1435,7 @@
       "lng": 30.412328
     },
     {
-      "id": 134,
+      "id": null,
       "address": "просп. Голосіївський, 15",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/PT2DSgG9VbzocgMf8",
@@ -1447,7 +1447,7 @@
       "lng": 30.5166686
     },
     {
-      "id": 135,
+      "id": null,
       "address": "просп. Леся Курбаса, 19А",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/aDPrjBNbfs1dPpUP9",
@@ -1459,7 +1459,7 @@
       "lng": 30.3679249
     },
     {
-      "id": 136,
+      "id": null,
       "address": "просп. Литовський, 4",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/995R5g3uaMGiH9KBA",
@@ -1471,7 +1471,7 @@
       "lng": 30.4518257
     },
     {
-      "id": 137,
+      "id": null,
       "address": "просп. Любомира Гузара, 30/28",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/aCkPL8xBnxe6ExJb6",
@@ -1483,7 +1483,7 @@
       "lng": 30.4174113
     },
     {
-      "id": 138,
+      "id": null,
       "address": "просп. Миколи Бажана, 10",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/b5doN2UCLirSTNkt7",
@@ -1495,7 +1495,7 @@
       "lng": 30.6203404
     },
     {
-      "id": 139,
+      "id": null,
       "address": "просп. Миколи Бажана, 3",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/Fa4Tue1reZqdDmhf8",
@@ -1507,7 +1507,7 @@
       "lng": 30.6553712
     },
     {
-      "id": 140,
+      "id": null,
       "address": "просп. Науки, 35, 1 поверї",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/SJ3sKQjJ8eLErod87",
@@ -1519,7 +1519,7 @@
       "lng": 30.5311451
     },
     {
-      "id": 141,
+      "id": null,
       "address": "просп. Оболонський, 20",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/XQTURMqnmeYPaAmB8",
@@ -1531,7 +1531,7 @@
       "lng": 30.4995269
     },
     {
-      "id": 143,
+      "id": null,
       "address": "просп. Перемоги, 60",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/j2yBAx46ibMWho9R8",
@@ -1543,7 +1543,7 @@
       "lng": 30.4357104
     },
     {
-      "id": 145,
+      "id": null,
       "address": "просп. Петра Григоренка, 22/20",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/UBAbFu3vtLbovXzb7",
@@ -1555,7 +1555,7 @@
       "lng": 30.6265926
     },
     {
-      "id": 146,
+      "id": null,
       "address": "просп. Петра Григоренка, 32Д",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/HSbMCa9eWYxXhHd78",
@@ -1567,7 +1567,7 @@
       "lng": 30.6324908
     },
     {
-      "id": 147,
+      "id": null,
       "address": "просп. Соборності, 8/2",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/y1re4gkCKkPvMpcz8",
@@ -1579,7 +1579,7 @@
       "lng": 30.6218744
     },
     {
-      "id": 148,
+      "id": null,
       "address": "просп. Степана Бандери, 6",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/HkuWQJQh9uTVhJoDA",
@@ -1591,7 +1591,7 @@
       "lng": 30.4952399
     },
     {
-      "id": 465,
+      "id": null,
       "address": "Харківське шосе, 144А",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/fuNSHKrWKcF4a1Z96",
@@ -1603,7 +1603,7 @@
       "lng": 30.64999488
     },
     {
-      "id": 149,
+      "id": null,
       "address": "Харківське шосе, 144В",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/QPXTx4SgcqhvpjTR6",
@@ -1615,7 +1615,7 @@
       "lng": 30.6506204
     },
     {
-      "id": 150,
+      "id": null,
       "address": "Харківське шосе, 8",
       "city": "Київ",
       "maps_url": "https://maps.app.goo.gl/uADAX6CU2mXjRVGc7",
@@ -1629,7 +1629,7 @@
   ],
   "Кропивницький": [
     {
-      "id": 415,
+      "id": null,
       "address": "вул. Велика Перспективна, 23",
       "city": "Кропивницький",
       "maps_url": "https://maps.app.goo.gl/oLn9SDbqQU7YCTqV7",
@@ -1641,7 +1641,7 @@
       "lng": 32.2692661
     },
     {
-      "id": 416,
+      "id": null,
       "address": "вул. Вокзальна, 24",
       "city": "Кропивницький",
       "maps_url": "https://maps.app.goo.gl/Vv5ArvkD9kJxd8G79",
@@ -1653,7 +1653,7 @@
       "lng": 32.2515326
     },
     {
-      "id": 417,
+      "id": null,
       "address": "вул. Генерала Жадова, 26",
       "city": "Кропивницький",
       "maps_url": "https://maps.app.goo.gl/gtdgRkpJXourWymg6",
@@ -1665,7 +1665,7 @@
       "lng": 32.2046854
     },
     {
-      "id": 419,
+      "id": null,
       "address": "вул. Пацаєва, 14",
       "city": "Кропивницький",
       "maps_url": "https://maps.app.goo.gl/8HXAcXZ81HS7bRUi8",
@@ -1677,7 +1677,7 @@
       "lng": 32.218571
     },
     {
-      "id": 420,
+      "id": null,
       "address": "вул. Пашутинська, 54/55",
       "city": "Кропивницький",
       "maps_url": "https://maps.app.goo.gl/s6f9jY8ivjWgMZVTA",
@@ -1689,7 +1689,7 @@
       "lng": 32.2656692
     },
     {
-      "id": 421,
+      "id": null,
       "address": "вул. Преображенська, 2",
       "city": "Кропивницький",
       "maps_url": "https://maps.app.goo.gl/VZxs2PsEWMvkASDe9",
@@ -1701,7 +1701,7 @@
       "lng": 32.2613149
     },
     {
-      "id": 422,
+      "id": null,
       "address": "вул. Соборна, 22",
       "city": "Кропивницький",
       "maps_url": "https://maps.app.goo.gl/r3A4DLQAeFAoX6Et8",
@@ -1713,7 +1713,7 @@
       "lng": 32.2481551
     },
     {
-      "id": 418,
+      "id": null,
       "address": "вул. Євгена Тельнова, 1",
       "city": "Кропивницький",
       "maps_url": "https://maps.app.goo.gl/uFTErv8osP28Bisa8",
@@ -1727,7 +1727,7 @@
   ],
   "Луцьк": [
     {
-      "id": 323,
+      "id": null,
       "address": "вул. Винниченка, 47",
       "city": "Луцьк",
       "maps_url": "https://maps.app.goo.gl/kJpoQbqJVBbUpXh4A",
@@ -1739,7 +1739,7 @@
       "lng": 25.3288368
     },
     {
-      "id": 308,
+      "id": null,
       "address": "вул. Воїнів-Інтернаціоналістів, 1",
       "city": "Луцьк",
       "maps_url": "https://maps.app.goo.gl/Y8Uw1Zpk8espQ5R69",
@@ -1751,7 +1751,7 @@
       "lng": 25.3620951
     },
     {
-      "id": 309,
+      "id": null,
       "address": "вул. Дубнівська, 12",
       "city": "Луцьк",
       "maps_url": "https://maps.app.goo.gl/dYJqZjjwWfzvNYXs9",
@@ -1763,7 +1763,7 @@
       "lng": 25.3585918
     },
     {
-      "id": 310,
+      "id": null,
       "address": "вул. Кравчука, 17",
       "city": "Луцьк",
       "maps_url": "https://maps.app.goo.gl/8AJx5xGoGp83yXEb6",
@@ -1775,7 +1775,7 @@
       "lng": 25.3592215
     },
     {
-      "id": 321,
+      "id": null,
       "address": "вул. Кривий Вал, 30а",
       "city": "Луцьк",
       "maps_url": "https://maps.app.goo.gl/7tvrbCP7vm8os3UL7?g_st=ic",
@@ -1787,7 +1787,7 @@
       "lng": 25.322997
     },
     {
-      "id": 311,
+      "id": null,
       "address": "вул. Сенаторки Левчанівської, 4",
       "city": "Луцьк",
       "maps_url": "https://maps.app.goo.gl/tvgpcZJu9RUzTpVh7",
@@ -1799,7 +1799,7 @@
       "lng": 25.3216748
     },
     {
-      "id": 312,
+      "id": null,
       "address": "вул. Червоного Хреста, 16",
       "city": "Луцьк",
       "maps_url": "https://maps.app.goo.gl/D46hnT65xfqVUBJC6",
@@ -1811,7 +1811,7 @@
       "lng": 25.3012533
     },
     {
-      "id": 315,
+      "id": null,
       "address": "просп. Волі, 27",
       "city": "Луцьк",
       "maps_url": "https://maps.app.goo.gl/CRDKNzz2Bu9K1Nwo7",
@@ -1823,7 +1823,7 @@
       "lng": 25.3387266
     },
     {
-      "id": 316,
+      "id": null,
       "address": "просп. Волі, 29",
       "city": "Луцьк",
       "maps_url": "https://maps.app.goo.gl/3cW8H4FM3FEiDAo59",
@@ -1835,7 +1835,7 @@
       "lng": 25.3401043
     },
     {
-      "id": 313,
+      "id": null,
       "address": "просп. Відродження, 11а",
       "city": "Луцьк",
       "maps_url": "https://maps.app.goo.gl/KEHRe8kWhdPjBFim6",
@@ -1847,7 +1847,7 @@
       "lng": 25.3774286
     },
     {
-      "id": 314,
+      "id": null,
       "address": "просп. Відродження, 29а",
       "city": "Луцьк",
       "maps_url": "https://maps.app.goo.gl/VTUVpzwNwp6q9xUq6",
@@ -1859,7 +1859,7 @@
       "lng": 25.3780126
     },
     {
-      "id": 322,
+      "id": null,
       "address": "просп. Молоді, 4",
       "city": "Луцьк",
       "maps_url": "https://maps.app.goo.gl/NzJBNZrY3FW3YwbU8",
@@ -1871,7 +1871,7 @@
       "lng": 25.3732262
     },
     {
-      "id": 318,
+      "id": null,
       "address": "просп. Президента Грушевського",
       "city": "Луцьк",
       "maps_url": "https://maps.app.goo.gl/7MJ8NzneWs6PbYLt5",
@@ -1883,7 +1883,7 @@
       "lng": 25.3328648
     },
     {
-      "id": 319,
+      "id": null,
       "address": "просп. Соборності, 20",
       "city": "Луцьк",
       "maps_url": "https://maps.app.goo.gl/mbuGoyajQnLug2GDA",
@@ -1895,7 +1895,7 @@
       "lng": 25.3656902
     },
     {
-      "id": 320,
+      "id": null,
       "address": "просп. Соборності, 42",
       "city": "Луцьк",
       "maps_url": "https://maps.app.goo.gl/4gBLsonCDqaK18C28",
@@ -1909,7 +1909,7 @@
   ],
   "Львів": [
     {
-      "id": 1,
+      "id": null,
       "address": "вул. Базарна, 8",
       "city": "Львів",
       "maps_url": "https://goo.gl/maps/3531PUV8KWZEibVN6",
@@ -1921,7 +1921,7 @@
       "lng": 24.0197712
     },
     {
-      "id": 62,
+      "id": null,
       "address": "вул. Богдана Хмельницького, 176",
       "city": "Львів",
       "maps_url": "https://maps.app.goo.gl/tpz8bpeDg8iHkLpd6",
@@ -1933,7 +1933,7 @@
       "lng": 24.0512992
     },
     {
-      "id": 2,
+      "id": null,
       "address": "вул. Богдана Хмельницького, 214",
       "city": "Львів",
       "maps_url": "https://maps.app.goo.gl/xagpxS2c2QV4UMMe9",
@@ -1945,7 +1945,7 @@
       "lng": 24.0577142
     },
     {
-      "id": 55,
+      "id": null,
       "address": "вул. Богдана Хмельницького, 275",
       "city": "Львів",
       "maps_url": "https://maps.app.goo.gl/sKCbo6KS232AXGi96",
@@ -1957,7 +1957,7 @@
       "lng": 24.0604515
     },
     {
-      "id": 3,
+      "id": null,
       "address": "вул. Валова, 13",
       "city": "Львів",
       "maps_url": "https://goo.gl/maps/N386netoEJuHHuYo6",
@@ -1969,7 +1969,7 @@
       "lng": 24.0328996
     },
     {
-      "id": 464,
+      "id": null,
       "address": "вул. Величковського, 30а",
       "city": "Львів",
       "maps_url": "https://maps.app.goo.gl/PhBPpAfLV2vP3BD98",
@@ -1981,7 +1981,7 @@
       "lng": 23.93433456
     },
     {
-      "id": 4,
+      "id": null,
       "address": "вул. Виговського, 49",
       "city": "Львів",
       "maps_url": "https://goo.gl/maps/HgfxA4gPtqbqaYrJ7",
@@ -1993,7 +1993,7 @@
       "lng": 23.9739055
     },
     {
-      "id": 5,
+      "id": null,
       "address": "вул. Володимира Великого, 34",
       "city": "Львів",
       "maps_url": "https://goo.gl/maps/jpFZhLzHTnF75J1cA",
@@ -2005,7 +2005,7 @@
       "lng": 23.9937866
     },
     {
-      "id": 6,
+      "id": null,
       "address": "вул. Володимира Великого, 59А",
       "city": "Львів",
       "maps_url": "https://goo.gl/maps/EsTUmoD4eQjMGeUk7",
@@ -2017,7 +2017,7 @@
       "lng": 23.9988691
     },
     {
-      "id": 7,
+      "id": null,
       "address": "вул. Володимира Великого, 59А",
       "city": "Львів",
       "maps_url": "https://goo.gl/maps/sAZKNt3wizHBzg3H7",
@@ -2029,7 +2029,7 @@
       "lng": 24.0001272
     },
     {
-      "id": 71,
+      "id": null,
       "address": "вул. Володимира Винниченка, 6",
       "city": "Львів",
       "maps_url": "https://maps.app.goo.gl/m5cNmtMDJ2EeTSoe6",
@@ -2041,7 +2041,7 @@
       "lng": 24.0356989
     },
     {
-      "id": 8,
+      "id": null,
       "address": "вул. Галицька, 31 (Винники)",
       "city": "Львів",
       "maps_url": "https://maps.app.goo.gl/airGKWw3LisYJmq68",
@@ -2053,7 +2053,7 @@
       "lng": 24.13881159
     },
     {
-      "id": 9,
+      "id": null,
       "address": "вул. Героїв УПА, 73",
       "city": "Львів",
       "maps_url": "https://goo.gl/maps/txGdVMjPMJjNtUvF8",
@@ -2065,7 +2065,7 @@
       "lng": 23.9908187
     },
     {
-      "id": 10,
+      "id": null,
       "address": "вул. Гетьмана Мазепи, 11В",
       "city": "Львів",
       "maps_url": "https://goo.gl/maps/BpGnytxwjDcRcXeC8",
@@ -2077,7 +2077,7 @@
       "lng": 24.0325217
     },
     {
-      "id": 18,
+      "id": null,
       "address": "вул. Гетьмана Мазепи, 24",
       "city": "Львів",
       "maps_url": "https://maps.app.goo.gl/2ejkaQBZzRwqfjsM8",
@@ -2089,7 +2089,7 @@
       "lng": 24.0397526
     },
     {
-      "id": 76,
+      "id": null,
       "address": "вул. Городоцька, 33",
       "city": "Львів",
       "maps_url": "https://maps.app.goo.gl/aJE3M8yCvygFvTzX9",
@@ -2101,7 +2101,7 @@
       "lng": 24.0214854
     },
     {
-      "id": 11,
+      "id": null,
       "address": "вул. Городоцька, 67",
       "city": "Львів",
       "maps_url": "https://goo.gl/maps/3RxC8MvwDVv7LK5R7",
@@ -2113,19 +2113,19 @@
       "lng": 24.0161939
     },
     {
-      "id": 75,
+      "id": null,
       "address": "вул. Городоцька, 94",
       "city": "Львів",
       "maps_url": "https://maps.app.goo.gl/Xbo563KmWkJkHpJP6",
       "update_day": null,
       "update_note": "Без фіксованого дня оновлення",
-      "network": "Євро Секонд Хенд",
+      "network": "ЄвроБренд",
       "lux_day": null,
       "lat": 49.8377694,
       "lng": 24.0053674
     },
     {
-      "id": 12,
+      "id": null,
       "address": "вул. Горської, 5а",
       "city": "Львів",
       "maps_url": "https://goo.gl/maps/MKXtpMQdkbTd1HhF6",
@@ -2137,7 +2137,7 @@
       "lng": 24.0014174
     },
     {
-      "id": 64,
+      "id": null,
       "address": "вул. Грінченка, 6",
       "city": "Львів",
       "maps_url": "https://maps.app.goo.gl/W2tfVydzMqSAPzJ86",
@@ -2149,7 +2149,7 @@
       "lng": 24.0519235
     },
     {
-      "id": 66,
+      "id": null,
       "address": "вул. Джорджа Вашингтона, 5А",
       "city": "Львів",
       "maps_url": "https://maps.app.goo.gl/xrtnN7S9nmF4LFUN6",
@@ -2161,7 +2161,7 @@
       "lng": 24.0691551
     },
     {
-      "id": 57,
+      "id": null,
       "address": "вул. Драгана, 2",
       "city": "Львів",
       "maps_url": "https://maps.app.goo.gl/rehrifj9Lvbe86NC8",
@@ -2173,7 +2173,7 @@
       "lng": 24.057194
     },
     {
-      "id": 74,
+      "id": null,
       "address": "вул. Зелена, 3",
       "city": "Львів",
       "maps_url": "https://maps.app.goo.gl/EGRQhoCHvgoPmvN48",
@@ -2185,7 +2185,7 @@
       "lng": 24.0352681
     },
     {
-      "id": 69,
+      "id": null,
       "address": "вул. Зелена, 69а",
       "city": "Львів",
       "maps_url": "https://maps.app.goo.gl/KMXL2XwkRyyY5CTo8",
@@ -2197,7 +2197,7 @@
       "lng": 24.0442431
     },
     {
-      "id": 14,
+      "id": null,
       "address": "вул. Княгині Ольги, 112 (ринок \"Провесінь\", біля Аквапарку)",
       "city": "Львів",
       "maps_url": "https://maps.app.goo.gl/Jt9NuHoYhbNqqQz37",
@@ -2209,7 +2209,7 @@
       "lng": 23.9975531
     },
     {
-      "id": 51,
+      "id": null,
       "address": "вул. Княгині Ольги, 114",
       "city": "Львів",
       "maps_url": "https://maps.app.goo.gl/b8JpirRYRZF5HhjL8",
@@ -2221,7 +2221,7 @@
       "lng": 23.9978875
     },
     {
-      "id": 58,
+      "id": null,
       "address": "вул. Княгині Ольги, 5а",
       "city": "Львів",
       "maps_url": "https://maps.app.goo.gl/nrBALVjWwy34D6mm9",
@@ -2233,7 +2233,7 @@
       "lng": 24.007113
     },
     {
-      "id": 15,
+      "id": null,
       "address": "вул. Котлярська, 6",
       "city": "Львів",
       "maps_url": "https://goo.gl/maps/cWpJS3cZosUiCtrM9",
@@ -2245,7 +2245,7 @@
       "lng": 24.0230858
     },
     {
-      "id": 54,
+      "id": null,
       "address": "вул. Личаківська, 201",
       "city": "Львів",
       "maps_url": "https://maps.app.goo.gl/4hP2t4YyR8APzNdq7",
@@ -2257,7 +2257,7 @@
       "lng": 24.0717151
     },
     {
-      "id": 63,
+      "id": null,
       "address": "вул. Любінська, 100",
       "city": "Львів",
       "maps_url": "https://maps.app.goo.gl/q1KK6N2iAKnvPDjJ6",
@@ -2269,7 +2269,7 @@
       "lng": 23.9732818
     },
     {
-      "id": 16,
+      "id": null,
       "address": "вул. Любінська, 102",
       "city": "Львів",
       "maps_url": "https://goo.gl/maps/BM6XTrMPtmXjDmco9",
@@ -2281,7 +2281,7 @@
       "lng": 23.9719732
     },
     {
-      "id": 17,
+      "id": null,
       "address": "вул. Любінська, 120",
       "city": "Львів",
       "maps_url": "https://goo.gl/maps/r2Zo3dLWR8G1zkFCA",
@@ -2293,7 +2293,7 @@
       "lng": 23.969197
     },
     {
-      "id": 19,
+      "id": null,
       "address": "вул. Медової Печери, 1",
       "city": "Львів",
       "maps_url": "https://goo.gl/maps/a7rLCVKQuGVtPwjw7",
@@ -2305,7 +2305,7 @@
       "lng": 24.0726361
     },
     {
-      "id": 20,
+      "id": null,
       "address": "вул. Наукова, 45",
       "city": "Львів",
       "maps_url": "https://goo.gl/maps/XNSf6ExSJUDG6bFX7",
@@ -2317,7 +2317,7 @@
       "lng": 23.9907647
     },
     {
-      "id": 21,
+      "id": null,
       "address": "вул. Наукова, 49а",
       "city": "Львів",
       "maps_url": "https://goo.gl/maps/XYVSceycMVBFHwsk9",
@@ -2329,7 +2329,7 @@
       "lng": 23.9891118
     },
     {
-      "id": 22,
+      "id": null,
       "address": "вул. Наукова, 51",
       "city": "Львів",
       "maps_url": "https://goo.gl/maps/7WZJRfw7iV3wZQDE9",
@@ -2341,7 +2341,7 @@
       "lng": 23.9871565
     },
     {
-      "id": 23,
+      "id": null,
       "address": "вул. Наукова, 64А",
       "city": "Львів",
       "maps_url": "https://goo.gl/maps/xwjZifUwvEFFgcBm9",
@@ -2353,7 +2353,7 @@
       "lng": 23.9930691
     },
     {
-      "id": 52,
+      "id": null,
       "address": "вул. Олександра Довженка, 2",
       "city": "Львів",
       "maps_url": "https://maps.app.goo.gl/ziDUJ6Cq1s1o5GYR6?g_st=ai",
@@ -2365,7 +2365,7 @@
       "lng": 24.0539834
     },
     {
-      "id": 24,
+      "id": null,
       "address": "вул. Олександра Довженка, 4",
       "city": "Львів",
       "maps_url": "https://maps.app.goo.gl/y4rXvqdFVApDnMn27",
@@ -2377,7 +2377,7 @@
       "lng": 24.0541017
     },
     {
-      "id": 25,
+      "id": null,
       "address": "вул. Пасічна, 51",
       "city": "Львів",
       "maps_url": "https://goo.gl/maps/KjPKKR8w4s3rWoHc7",
@@ -2389,7 +2389,7 @@
       "lng": 24.0715334
     },
     {
-      "id": 26,
+      "id": null,
       "address": "вул. Пасічна, 53",
       "city": "Львів",
       "maps_url": "https://goo.gl/maps/Sv53hH3BwiUygUAWA",
@@ -2401,7 +2401,7 @@
       "lng": 24.0726361
     },
     {
-      "id": 77,
+      "id": null,
       "address": "вул. Пасічна, 96А",
       "city": "Львів",
       "maps_url": "https://maps.app.goo.gl/XSXHCaTqCMMH6aFR9",
@@ -2413,7 +2413,7 @@
       "lng": 24.076676
     },
     {
-      "id": 67,
+      "id": null,
       "address": "вул. Патона, 2",
       "city": "Львів",
       "maps_url": "https://maps.app.goo.gl/fFRVe4nthBw8fVyZ6",
@@ -2425,7 +2425,7 @@
       "lng": 23.96110685
     },
     {
-      "id": 73,
+      "id": null,
       "address": "вул. Патона, 2",
       "city": "Львів",
       "maps_url": "https://maps.app.goo.gl/5Z7ZxyW1CmrW1zDr9",
@@ -2437,7 +2437,7 @@
       "lng": 23.9611001
     },
     {
-      "id": 27,
+      "id": null,
       "address": "вул. Патона, 2/2",
       "city": "Львів",
       "maps_url": "https://maps.app.goo.gl/9GEiLF7UuWf6JmyNA",
@@ -2449,7 +2449,7 @@
       "lng": 23.9650007
     },
     {
-      "id": 28,
+      "id": null,
       "address": "вул. Петра Дорошенка, 1 (2 поверх)",
       "city": "Львів",
       "maps_url": "https://goo.gl/maps/yA5nMvUSzL3B35eg7",
@@ -2461,7 +2461,7 @@
       "lng": 24.0275202
     },
     {
-      "id": 70,
+      "id": null,
       "address": "вул. Петра Дорошенка, 15",
       "city": "Львів",
       "maps_url": "https://maps.app.goo.gl/1gZkX1eDJKCYE6im7",
@@ -2473,7 +2473,7 @@
       "lng": 24.0265511
     },
     {
-      "id": 68,
+      "id": null,
       "address": "вул. Симона Петлюри, 2А",
       "city": "Львів",
       "maps_url": "https://maps.app.goo.gl/webgLWnGM8h16WVB8",
@@ -2485,7 +2485,7 @@
       "lng": 23.978753
     },
     {
-      "id": 29,
+      "id": null,
       "address": "вул. Симона Петлюри, 3",
       "city": "Львів",
       "maps_url": "https://maps.app.goo.gl/KtJVKSAqHEvj1NTq5",
@@ -2497,7 +2497,7 @@
       "lng": 23.9791039
     },
     {
-      "id": 53,
+      "id": null,
       "address": "вул. Сихівська, 18",
       "city": "Львів",
       "maps_url": "https://maps.app.goo.gl/DHtjxTVYVMvYFgtT7?g_st=ac",
@@ -2509,7 +2509,7 @@
       "lng": 24.06366346
     },
     {
-      "id": 30,
+      "id": null,
       "address": "вул. Сихівська, 18 (2 поверх)",
       "city": "Львів",
       "maps_url": "https://goo.gl/maps/aAdmYxowoQGwdkVLA",
@@ -2521,7 +2521,7 @@
       "lng": 24.063642
     },
     {
-      "id": 31,
+      "id": null,
       "address": "вул. Словацького, 14",
       "city": "Львів",
       "maps_url": "https://goo.gl/maps/gLsiv2fprXMui6BFA",
@@ -2533,7 +2533,7 @@
       "lng": 24.0232014
     },
     {
-      "id": 32,
+      "id": null,
       "address": "вул. Смаль-Стоцького, 1",
       "city": "Львів",
       "maps_url": "https://goo.gl/maps/VBzsbVEkUwsJY22QA",
@@ -2545,7 +2545,7 @@
       "lng": 23.995041
     },
     {
-      "id": 33,
+      "id": null,
       "address": "вул. Стрийська, 45",
       "city": "Львів",
       "maps_url": "https://goo.gl/maps/9R2USTytFBekywGJ7",
@@ -2557,7 +2557,7 @@
       "lng": 24.020103
     },
     {
-      "id": 34,
+      "id": null,
       "address": "вул. Стрийська, 57",
       "city": "Львів",
       "maps_url": "https://goo.gl/maps/Ti3A5ap9N9cmvhaH6",
@@ -2569,7 +2569,7 @@
       "lng": 24.0184686
     },
     {
-      "id": 72,
+      "id": null,
       "address": "вул. Стрийська, 61",
       "city": "Львів",
       "maps_url": "https://maps.app.goo.gl/DLJhz2snWBr7xSJy8",
@@ -2581,7 +2581,7 @@
       "lng": 24.0178032
     },
     {
-      "id": 59,
+      "id": null,
       "address": "вул. Тараса Шевченка, 31",
       "city": "Львів",
       "maps_url": "https://maps.app.goo.gl/bKQAZUqu58D44gHJ9",
@@ -2593,7 +2593,7 @@
       "lng": 24.0065057
     },
     {
-      "id": 35,
+      "id": null,
       "address": "вул. Цехова, 1",
       "city": "Львів",
       "maps_url": "https://goo.gl/maps/Khvyvzv456BziiQk8",
@@ -2605,7 +2605,7 @@
       "lng": 24.0241096
     },
     {
-      "id": 65,
+      "id": null,
       "address": "вул. Шевченка, 358",
       "city": "Львів",
       "maps_url": "https://maps.app.goo.gl/D3CWsRspPoS2TfTN9",
@@ -2617,7 +2617,7 @@
       "lng": 23.952434
     },
     {
-      "id": 36,
+      "id": null,
       "address": "вул. Широка, 29",
       "city": "Львів",
       "maps_url": "https://goo.gl/maps/56ocd8P1TDaFmF4u9",
@@ -2629,7 +2629,7 @@
       "lng": 23.9762057
     },
     {
-      "id": 37,
+      "id": null,
       "address": "вул. Широка, 70б",
       "city": "Львів",
       "maps_url": "https://goo.gl/maps/tFZzz9chmNUX3RvN7",
@@ -2641,7 +2641,7 @@
       "lng": 23.965
     },
     {
-      "id": 38,
+      "id": null,
       "address": "вул. Широка, 81",
       "city": "Львів",
       "maps_url": "https://goo.gl/maps/esPXKqin8LQDKDoKA",
@@ -2653,7 +2653,7 @@
       "lng": 23.967057
     },
     {
-      "id": 40,
+      "id": null,
       "address": "вул. Шота Руставелі, 42",
       "city": "Львів",
       "maps_url": "https://goo.gl/maps/fafw8FKwt5mNUA9R8",
@@ -2665,7 +2665,7 @@
       "lng": 24.0323124
     },
     {
-      "id": 13,
+      "id": null,
       "address": "вул. Івана Кавалерідзе, 6",
       "city": "Львів",
       "maps_url": "https://goo.gl/maps/vWUd4cbL8phNqoS99",
@@ -2677,7 +2677,7 @@
       "lng": 24.064476
     },
     {
-      "id": 61,
+      "id": null,
       "address": "вулиця Горської, 2а",
       "city": "Львів",
       "maps_url": "https://maps.app.goo.gl/AufXmm9SDXMGXq6p9",
@@ -2689,7 +2689,7 @@
       "lng": 24.0002858
     },
     {
-      "id": 41,
+      "id": null,
       "address": "пл. Липнева, 6",
       "city": "Львів",
       "maps_url": "https://goo.gl/maps/VHTkxM9qxx3qJ6k36",
@@ -2701,7 +2701,7 @@
       "lng": 24.0024235
     },
     {
-      "id": 42,
+      "id": null,
       "address": "пл. Соборна, 5",
       "city": "Львів",
       "maps_url": "https://goo.gl/maps/6PVpGEarVRPNTEmP7",
@@ -2713,7 +2713,7 @@
       "lng": 24.0355365
     },
     {
-      "id": 60,
+      "id": null,
       "address": "пр. В'ячеслава Чорновола, 101",
       "city": "Львів",
       "maps_url": "https://maps.app.goo.gl/m9DPs7QoRNpKHCSe8",
@@ -2725,7 +2725,7 @@
       "lng": 24.015622
     },
     {
-      "id": 43,
+      "id": null,
       "address": "пр. В'ячеслава Чорновола, 45",
       "city": "Львів",
       "maps_url": "https://goo.gl/maps/g17PxeXvtxo6fCqz5",
@@ -2737,7 +2737,7 @@
       "lng": 24.0220343
     },
     {
-      "id": 44,
+      "id": null,
       "address": "пр. В'ячеслава Чорновола, 57",
       "city": "Львів",
       "maps_url": "https://goo.gl/maps/5DpAMrNCUdAViq9r6",
@@ -2749,7 +2749,7 @@
       "lng": 24.0213312
     },
     {
-      "id": 45,
+      "id": null,
       "address": "пр. В'ячеслава Чорновола, 95",
       "city": "Львів",
       "maps_url": "https://goo.gl/maps/Pcw5KUz7526aoEgf7",
@@ -2761,7 +2761,7 @@
       "lng": 24.0167166
     },
     {
-      "id": 46,
+      "id": null,
       "address": "пр. Червоної Калини, 105",
       "city": "Львів",
       "maps_url": "https://goo.gl/maps/dA3mqn4cymronmPS8",
@@ -2773,7 +2773,7 @@
       "lng": 24.0603717
     },
     {
-      "id": 50,
+      "id": null,
       "address": "пр. Червоної Калини, 109",
       "city": "Львів",
       "maps_url": "https://maps.app.goo.gl/MUbXmGYbM3uXFee2A",
@@ -2785,7 +2785,7 @@
       "lng": 24.0604385
     },
     {
-      "id": 47,
+      "id": null,
       "address": "пр. Червоної Калини, 59",
       "city": "Львів",
       "maps_url": "https://goo.gl/maps/27ueUAsmLk4osYJj7",
@@ -2797,7 +2797,7 @@
       "lng": 24.0536569
     },
     {
-      "id": 48,
+      "id": null,
       "address": "пр. Червоної Калини, 66А",
       "city": "Львів",
       "maps_url": "https://goo.gl/maps/kxDk72Wo4JJ2mjN99",
@@ -2809,7 +2809,7 @@
       "lng": 24.0559005
     },
     {
-      "id": 56,
+      "id": null,
       "address": "пр. Чорновола, 67",
       "city": "Львів",
       "maps_url": "https://maps.app.goo.gl/mCc9bRgA4jBs2EuR6",
@@ -2823,7 +2823,7 @@
   ],
   "Миколаїв": [
     {
-      "id": 423,
+      "id": null,
       "address": "вул. 4-а Поздовжня, 85",
       "city": "Миколаїв",
       "maps_url": "https://maps.app.goo.gl/2dgyomAzNtvhJkty7",
@@ -2835,7 +2835,7 @@
       "lng": 32.0672229
     },
     {
-      "id": 424,
+      "id": null,
       "address": "вул. Адміральська, 21",
       "city": "Миколаїв",
       "maps_url": "https://maps.app.goo.gl/XP7BMF2J288yLwPv6",
@@ -2847,7 +2847,7 @@
       "lng": 31.9904923
     },
     {
-      "id": 425,
+      "id": null,
       "address": "вул. Архітектора Старова, 2А",
       "city": "Миколаїв",
       "maps_url": "https://maps.app.goo.gl/jA1gnWudw45sEPBSA",
@@ -2859,7 +2859,7 @@
       "lng": 32.0040589
     },
     {
-      "id": 426,
+      "id": null,
       "address": "вул. Космонавтів, 53/1",
       "city": "Миколаїв",
       "maps_url": "https://maps.app.goo.gl/Sa9G4KTba5VZNqoP7",
@@ -2871,7 +2871,7 @@
       "lng": 32.0570417
     },
     {
-      "id": 427,
+      "id": null,
       "address": "вул. Космонавтів, 81",
       "city": "Миколаїв",
       "maps_url": "https://maps.app.goo.gl/6qXALyXa5LYNfDKz7",
@@ -2883,7 +2883,7 @@
       "lng": 32.0774123
     },
     {
-      "id": 428,
+      "id": null,
       "address": "вул. Космонавтів, 83/1",
       "city": "Миколаїв",
       "maps_url": "https://maps.app.goo.gl/Fh7tyDKrvHYKpY3D9",
@@ -2895,7 +2895,7 @@
       "lng": 32.0777285
     },
     {
-      "id": 430,
+      "id": null,
       "address": "вул. Новоодеська, 20",
       "city": "Миколаїв",
       "maps_url": "https://maps.app.goo.gl/ad1W1eBS3ax2kGtu5",
@@ -2907,7 +2907,7 @@
       "lng": 31.995493
     },
     {
-      "id": 429,
+      "id": null,
       "address": "вул. Нікольська, 14",
       "city": "Миколаїв",
       "maps_url": "https://maps.app.goo.gl/G9aFAHwNKNSsD2pcA",
@@ -2919,7 +2919,7 @@
       "lng": 31.974678
     },
     {
-      "id": 431,
+      "id": null,
       "address": "вул. Погранична, 169",
       "city": "Миколаїв",
       "maps_url": "https://maps.app.goo.gl/6jtgUgAKRYBvsjHEA",
@@ -2931,7 +2931,7 @@
       "lng": 32.0323557
     },
     {
-      "id": 432,
+      "id": null,
       "address": "вул. Рюміна, 25",
       "city": "Миколаїв",
       "maps_url": "https://maps.app.goo.gl/9QEU9c8RqC3Vybby9",
@@ -2943,7 +2943,7 @@
       "lng": 31.974737
     },
     {
-      "id": 433,
+      "id": null,
       "address": "вул. Центральний, 122/7",
       "city": "Миколаїв",
       "maps_url": "https://maps.app.goo.gl/PBjEBbe4RdPsJifs7",
@@ -2955,7 +2955,7 @@
       "lng": 32.0087893
     },
     {
-      "id": 434,
+      "id": null,
       "address": "просп. Миру, 22",
       "city": "Миколаїв",
       "maps_url": "https://maps.app.goo.gl/qA7rhGWYp9EucoY98",
@@ -2967,7 +2967,7 @@
       "lng": 32.0466495
     },
     {
-      "id": 435,
+      "id": null,
       "address": "просп. Миру, 2г",
       "city": "Миколаїв",
       "maps_url": "https://maps.app.goo.gl/JWmVF79nHUBzYjSQ8",
@@ -2979,7 +2979,7 @@
       "lng": 32.0383038
     },
     {
-      "id": 436,
+      "id": null,
       "address": "просп. Миру, 40а",
       "city": "Миколаїв",
       "maps_url": "https://maps.app.goo.gl/h97VYk7spcmFWvuR9",
@@ -2991,7 +2991,7 @@
       "lng": 32.0506177
     },
     {
-      "id": 437,
+      "id": null,
       "address": "просп. Центральний, 107/1",
       "city": "Миколаїв",
       "maps_url": "https://maps.app.goo.gl/rzs6YQARaxLZ7hUn6",
@@ -3003,7 +3003,7 @@
       "lng": 32.0021098
     },
     {
-      "id": 438,
+      "id": null,
       "address": "просп. Центральний, 11",
       "city": "Миколаїв",
       "maps_url": "https://maps.app.goo.gl/ZCTk5v9CV4tdu1jC7",
@@ -3015,7 +3015,7 @@
       "lng": 31.9661711
     },
     {
-      "id": 439,
+      "id": null,
       "address": "просп. Центральний, 184",
       "city": "Миколаїв",
       "maps_url": "https://maps.app.goo.gl/fHyVUiuYpzBGmioh9",
@@ -3027,7 +3027,7 @@
       "lng": 32.0197739
     },
     {
-      "id": 440,
+      "id": null,
       "address": "просп. Центральний, 25А",
       "city": "Миколаїв",
       "maps_url": "https://maps.app.goo.gl/6DY3hC1XojpCv9VX7",
@@ -3039,7 +3039,7 @@
       "lng": 31.9721325
     },
     {
-      "id": 441,
+      "id": null,
       "address": "просп. Центральний, 69/29а",
       "city": "Миколаїв",
       "maps_url": "https://maps.app.goo.gl/1cm8KyspbvRHugbq8",
@@ -3053,7 +3053,7 @@
   ],
   "Одеса": [
     {
-      "id": 206,
+      "id": null,
       "address": "вул. Академіка Вільямса, 67",
       "city": "Одеса",
       "maps_url": "https://maps.app.goo.gl/Z4gTv9hwPZFR2PQx9",
@@ -3065,7 +3065,7 @@
       "lng": 30.7260402
     },
     {
-      "id": 207,
+      "id": null,
       "address": "вул. Балківська, 139А",
       "city": "Одеса",
       "maps_url": "https://maps.app.goo.gl/bvFcqmFApwRrRBJz6",
@@ -3077,7 +3077,7 @@
       "lng": 30.7065506
     },
     {
-      "id": 208,
+      "id": null,
       "address": "вул. Генерала Петрова, 17/2",
       "city": "Одеса",
       "maps_url": "https://maps.app.goo.gl/XxvGEAWZ9S4XHiXs5",
@@ -3089,7 +3089,7 @@
       "lng": 30.7101144
     },
     {
-      "id": 209,
+      "id": null,
       "address": "вул. Генуезька, 20",
       "city": "Одеса",
       "maps_url": "https://maps.app.goo.gl/tfvoJ4QLEVD4uTGd6",
@@ -3101,7 +3101,7 @@
       "lng": 30.7558445
     },
     {
-      "id": 210,
+      "id": null,
       "address": "вул. Героїв Оборони Одеси, 94",
       "city": "Одеса",
       "maps_url": "https://maps.app.goo.gl/iNF2u5YyWpwchbgH7",
@@ -3113,7 +3113,7 @@
       "lng": 30.785827
     },
     {
-      "id": 212,
+      "id": null,
       "address": "вул. Канатна, 38",
       "city": "Одеса",
       "maps_url": "https://maps.app.goo.gl/XvRwfVGqiRwtTWpz6",
@@ -3125,7 +3125,7 @@
       "lng": 30.7475889
     },
     {
-      "id": 213,
+      "id": null,
       "address": "вул. Лейтенанта Шмідта, 19",
       "city": "Одеса",
       "maps_url": "https://maps.app.goo.gl/8jxqqBSsp3Ea9XVw9",
@@ -3137,7 +3137,7 @@
       "lng": 30.7427443
     },
     {
-      "id": 214,
+      "id": null,
       "address": "вул. Мала Арнаутська, 109",
       "city": "Одеса",
       "maps_url": "https://maps.app.goo.gl/AY5cB3MpffHBBNky7",
@@ -3149,7 +3149,7 @@
       "lng": 30.732391
     },
     {
-      "id": 215,
+      "id": null,
       "address": "вул. Мала Арнаутська, 113",
       "city": "Одеса",
       "maps_url": "https://maps.app.goo.gl/ELNEXUAayobSy2x56",
@@ -3161,7 +3161,7 @@
       "lng": 30.731118
     },
     {
-      "id": 216,
+      "id": null,
       "address": "вул. Садова, 20",
       "city": "Одеса",
       "maps_url": "https://maps.app.goo.gl/LMeEoaENswWdWUuz7",
@@ -3173,7 +3173,7 @@
       "lng": 30.7306537
     },
     {
-      "id": 217,
+      "id": null,
       "address": "вул. Стовпова, 19А",
       "city": "Одеса",
       "maps_url": "https://maps.app.goo.gl/dmy2Ag8BTb37d1GX7",
@@ -3185,7 +3185,7 @@
       "lng": 30.6724037
     },
     {
-      "id": 211,
+      "id": null,
       "address": "вул. Івана та Юрія Лип, 34",
       "city": "Одеса",
       "maps_url": "https://maps.app.goo.gl/ZLAfQuzTrQNdwbkr6",
@@ -3197,7 +3197,7 @@
       "lng": 30.7041763
     },
     {
-      "id": 218,
+      "id": null,
       "address": "Люстдорфська дорога, 162",
       "city": "Одеса",
       "maps_url": "https://maps.app.goo.gl/9pXQgRkVRJzt1bep7",
@@ -3209,7 +3209,7 @@
       "lng": 30.7321678
     },
     {
-      "id": 219,
+      "id": null,
       "address": "Люстдорфська дорога, 89Б",
       "city": "Одеса",
       "maps_url": "https://maps.app.goo.gl/yw1nDeN3Kms8TMwCA",
@@ -3221,7 +3221,7 @@
       "lng": 30.727483
     },
     {
-      "id": 220,
+      "id": null,
       "address": "Миколаївська дорога, 287А",
       "city": "Одеса",
       "maps_url": "https://maps.app.goo.gl/JYU57hUXw9FuR9X6A",
@@ -3233,7 +3233,7 @@
       "lng": 30.7581055
     },
     {
-      "id": 221,
+      "id": null,
       "address": "просп. Адміральський проспект, 35А",
       "city": "Одеса",
       "maps_url": "https://maps.app.goo.gl/nR7kuhjT8MTxcDbc7",
@@ -3245,7 +3245,7 @@
       "lng": 30.7295451
     },
     {
-      "id": 222,
+      "id": null,
       "address": "просп. Добровольського, 125",
       "city": "Одеса",
       "maps_url": "https://maps.app.goo.gl/Ywef1g1k1BnKUdh88",
@@ -3257,7 +3257,7 @@
       "lng": 30.7896774
     },
     {
-      "id": 223,
+      "id": null,
       "address": "просп. Добровольського, 159",
       "city": "Одеса",
       "maps_url": "https://maps.app.goo.gl/ZLFWnAqjLjMDaPKn8",
@@ -3269,7 +3269,7 @@
       "lng": 30.8009622
     },
     {
-      "id": 224,
+      "id": null,
       "address": "просп. Шевченка, 7",
       "city": "Одеса",
       "maps_url": "https://maps.app.goo.gl/6yPTqaj7GnwYbkUu5",
@@ -3283,7 +3283,7 @@
   ],
   "Полтава": [
     {
-      "id": 381,
+      "id": null,
       "address": "вул. 1100-річчя Полтави, 4",
       "city": "Полтава",
       "maps_url": "https://maps.app.goo.gl/TDvjTqkVN8KoasDj9",
@@ -3295,7 +3295,7 @@
       "lng": 34.5514132
     },
     {
-      "id": 382,
+      "id": null,
       "address": "вул. Алмазна вулиця, 6/11",
       "city": "Полтава",
       "maps_url": "https://maps.app.goo.gl/HGyfRSrMvjkiKDmF7",
@@ -3307,7 +3307,7 @@
       "lng": 34.5131763
     },
     {
-      "id": 383,
+      "id": null,
       "address": "вул. В'ячеслава Чорновола, 20А",
       "city": "Полтава",
       "maps_url": "https://maps.app.goo.gl/HqoA7JmEZjZVDtet9",
@@ -3319,7 +3319,7 @@
       "lng": 34.5461796
     },
     {
-      "id": 384,
+      "id": null,
       "address": "вул. Котляревського, 15А",
       "city": "Полтава",
       "maps_url": "https://maps.app.goo.gl/97DbDQCr9FxAqD4c7",
@@ -3331,7 +3331,7 @@
       "lng": 34.5553135
     },
     {
-      "id": 385,
+      "id": null,
       "address": "вул. Михайла Грушевського, 11",
       "city": "Полтава",
       "maps_url": "https://maps.app.goo.gl/pjF1ijewmBUTaWjG7",
@@ -3343,7 +3343,7 @@
       "lng": 34.5181293
     },
     {
-      "id": 386,
+      "id": null,
       "address": "вул. Шевченка, 27",
       "city": "Полтава",
       "maps_url": "https://maps.app.goo.gl/ZfDj1W2f4wjPkFTj9",
@@ -3355,7 +3355,7 @@
       "lng": 34.5474721
     },
     {
-      "id": 387,
+      "id": null,
       "address": "вул. Шевченка, 27",
       "city": "Полтава",
       "maps_url": "https://maps.app.goo.gl/GQ7BemftivQsr7h2A",
@@ -3367,7 +3367,7 @@
       "lng": 34.5474721
     },
     {
-      "id": 388,
+      "id": null,
       "address": "пров. Романа Шухевича, 4",
       "city": "Полтава",
       "maps_url": "https://maps.app.goo.gl/bSfADdtqXxqFPCbw5",
@@ -3381,7 +3381,7 @@
   ],
   "Рівне": [
     {
-      "id": 276,
+      "id": null,
       "address": "вул. Борисенка, 2",
       "city": "Рівне",
       "maps_url": "https://maps.app.goo.gl/ySTSP1iiMUtsG4z5A",
@@ -3393,7 +3393,7 @@
       "lng": 26.2478088
     },
     {
-      "id": 277,
+      "id": null,
       "address": "вул. Вячеслава Чорновола, 17",
       "city": "Рівне",
       "maps_url": "https://maps.app.goo.gl/D9rvUkCM2A3uWfcx8",
@@ -3405,7 +3405,7 @@
       "lng": 26.25284
     },
     {
-      "id": 278,
+      "id": null,
       "address": "вул. Гетьмана Сагайдачного, 4А",
       "city": "Рівне",
       "maps_url": "https://maps.app.goo.gl/K8Mb2BbkYqhVQ2m9A",
@@ -3417,7 +3417,7 @@
       "lng": 26.2426636
     },
     {
-      "id": 279,
+      "id": null,
       "address": "вул. Гетьмана Сагайдачного, 4А",
       "city": "Рівне",
       "maps_url": "https://maps.app.goo.gl/K8Mb2BbkYqhVQ2m9A",
@@ -3429,7 +3429,7 @@
       "lng": 26.2452385
     },
     {
-      "id": 280,
+      "id": null,
       "address": "вул. Київська, 10",
       "city": "Рівне",
       "maps_url": "https://maps.app.goo.gl/Bp4EixcBDQC5wibA6",
@@ -3441,7 +3441,7 @@
       "lng": 26.249059
     },
     {
-      "id": 281,
+      "id": null,
       "address": "вул. Київська, 10",
       "city": "Рівне",
       "maps_url": "https://maps.app.goo.gl/99iGjHxMcvHSTLvp6",
@@ -3453,7 +3453,7 @@
       "lng": 26.2746223
     },
     {
-      "id": 282,
+      "id": null,
       "address": "вул. Київська, 10",
       "city": "Рівне",
       "maps_url": "https://maps.app.goo.gl/Bp4EixcBDQC5wibA6",
@@ -3465,7 +3465,7 @@
       "lng": 26.2753394
     },
     {
-      "id": 283,
+      "id": null,
       "address": "вул. Князя Острозького, 14,",
       "city": "Рівне",
       "maps_url": "https://maps.app.goo.gl/39BSEjVeX6mCY9Zi9",
@@ -3477,7 +3477,7 @@
       "lng": 26.1995786
     },
     {
-      "id": 284,
+      "id": null,
       "address": "вул. Князя Острозького, 14,",
       "city": "Рівне",
       "maps_url": "https://maps.app.goo.gl/39BSEjVeX6mCY9Zi9",
@@ -3489,7 +3489,7 @@
       "lng": 26.2021535
     },
     {
-      "id": 285,
+      "id": null,
       "address": "вул. Князя Романа, 13",
       "city": "Рівне",
       "maps_url": "https://maps.app.goo.gl/ZmacY6i9WV9gpjj39",
@@ -3501,7 +3501,7 @@
       "lng": 26.2736079
     },
     {
-      "id": 286,
+      "id": null,
       "address": "вул. Соборна, 16 А",
       "city": "Рівне",
       "maps_url": "https://maps.app.goo.gl/bhrHXDMnq7d6kpC37",
@@ -3513,7 +3513,7 @@
       "lng": 26.2393655
     },
     {
-      "id": 287,
+      "id": null,
       "address": "вул. Соборна, 16 А",
       "city": "Рівне",
       "maps_url": "https://maps.app.goo.gl/bhrHXDMnq7d6kpC37",
@@ -3525,7 +3525,7 @@
       "lng": 26.2584199
     },
     {
-      "id": 288,
+      "id": null,
       "address": "вул. Соборна, 332",
       "city": "Рівне",
       "maps_url": "https://maps.app.goo.gl/zz9CWiuaa4g7Fv1c8",
@@ -3537,7 +3537,7 @@
       "lng": 26.2313542
     },
     {
-      "id": 289,
+      "id": null,
       "address": "вул. Соборна, 38",
       "city": "Рівне",
       "maps_url": "https://maps.app.goo.gl/WY7J8HNZRKU7dJQ88",
@@ -3549,7 +3549,7 @@
       "lng": 26.2533904
     },
     {
-      "id": 290,
+      "id": null,
       "address": "вул. Соборна, 416",
       "city": "Рівне",
       "maps_url": "https://maps.app.goo.gl/zbN7T4kVaS3vYZ2d8",
@@ -3561,7 +3561,7 @@
       "lng": 26.2093957
     },
     {
-      "id": 291,
+      "id": null,
       "address": "вул. Соборна, 416",
       "city": "Рівне",
       "maps_url": "https://maps.app.goo.gl/zbN7T4kVaS3vYZ2d8",
@@ -3573,7 +3573,7 @@
       "lng": 26.2124392
     },
     {
-      "id": 292,
+      "id": null,
       "address": "вул. Соборна, 63",
       "city": "Рівне",
       "maps_url": "https://maps.app.goo.gl/iAQURKjFdQhD7p8R9",
@@ -3585,7 +3585,7 @@
       "lng": 26.2446186
     },
     {
-      "id": 293,
+      "id": null,
       "address": "вул. Соборна, 91",
       "city": "Рівне",
       "maps_url": "https://maps.app.goo.gl/PTx7e3eaS9BBjuBJ9",
@@ -3597,7 +3597,7 @@
       "lng": 26.2446186
     },
     {
-      "id": 294,
+      "id": null,
       "address": "вул. Степана Бандери, 49",
       "city": "Рівне",
       "maps_url": "https://maps.app.goo.gl/xwWgMTGzWigvxsEH7",
@@ -3609,7 +3609,7 @@
       "lng": 26.2135782
     },
     {
-      "id": 295,
+      "id": null,
       "address": "вул. Степана Бандери, 49",
       "city": "Рівне",
       "maps_url": "https://maps.app.goo.gl/xwWgMTGzWigvxsEH7",
@@ -3621,7 +3621,7 @@
       "lng": 26.2661292
     },
     {
-      "id": 296,
+      "id": null,
       "address": "просп. Генерала Безручка, 5",
       "city": "Рівне",
       "maps_url": "https://maps.app.goo.gl/NWLZPTe5XwJqtmxW7",
@@ -3633,7 +3633,7 @@
       "lng": 26.2730539
     },
     {
-      "id": 297,
+      "id": null,
       "address": "просп. Генерала Безручка, 5",
       "city": "Рівне",
       "maps_url": "https://maps.app.goo.gl/NWLZPTe5XwJqtmxW7",
@@ -3647,7 +3647,7 @@
   ],
   "Суми": [
     {
-      "id": 398,
+      "id": null,
       "address": "вул. Воскресенська, 18",
       "city": "Суми",
       "maps_url": "https://maps.app.goo.gl/fxi8FoaFbmWk8iNQ6",
@@ -3659,7 +3659,7 @@
       "lng": 34.8001593
     },
     {
-      "id": 399,
+      "id": null,
       "address": "вул. Герасима Кондратьєва, 8",
       "city": "Суми",
       "maps_url": "https://maps.app.goo.gl/qB56Ab4zMS8F9oXL6",
@@ -3671,7 +3671,7 @@
       "lng": 34.7969698
     },
     {
-      "id": 400,
+      "id": null,
       "address": "вул. Героїв Крут, 76",
       "city": "Суми",
       "maps_url": "https://maps.app.goo.gl/FgBKamGaReCnUCn86",
@@ -3683,7 +3683,7 @@
       "lng": 34.844358
     },
     {
-      "id": 401,
+      "id": null,
       "address": "вул. Гетьмана Павла Скоропадського, 22",
       "city": "Суми",
       "maps_url": "https://maps.app.goo.gl/HWB34K1692pQZ5TB8",
@@ -3695,7 +3695,7 @@
       "lng": 34.8118908
     },
     {
-      "id": 402,
+      "id": null,
       "address": "вул. Засумська, 10",
       "city": "Суми",
       "maps_url": "https://maps.app.goo.gl/rdm53U7jAqc7GUFx9",
@@ -3707,7 +3707,7 @@
       "lng": 34.7947691
     },
     {
-      "id": 404,
+      "id": null,
       "address": "вул. Нижньовоскресенська, 1",
       "city": "Суми",
       "maps_url": "https://maps.app.goo.gl/HexQ4WfNfH8EwHaZA",
@@ -3719,7 +3719,7 @@
       "lng": 34.796109
     },
     {
-      "id": 405,
+      "id": null,
       "address": "вул. Романа Атаманюка, 29",
       "city": "Суми",
       "maps_url": "https://maps.app.goo.gl/5DUHXmtoLYWtWwuN7",
@@ -3731,7 +3731,7 @@
       "lng": 34.7726669
     },
     {
-      "id": 406,
+      "id": null,
       "address": "вул. Харківська, 24",
       "city": "Суми",
       "maps_url": "https://maps.app.goo.gl/b9htqDEnmsAX3uQFA",
@@ -3743,7 +3743,7 @@
       "lng": 34.8140186
     },
     {
-      "id": 407,
+      "id": null,
       "address": "вул. Харківська, 4",
       "city": "Суми",
       "maps_url": "https://maps.app.goo.gl/pbjVvTPyfFdGGGpF8",
@@ -3755,7 +3755,7 @@
       "lng": 34.8080899
     },
     {
-      "id": 408,
+      "id": null,
       "address": "вул. Юрія Вєтрова, 9",
       "city": "Суми",
       "maps_url": "https://maps.app.goo.gl/QAnkiphx3XEbBnMP7",
@@ -3767,7 +3767,7 @@
       "lng": 34.8057658
     },
     {
-      "id": 403,
+      "id": null,
       "address": "вул. Іллінська, 12",
       "city": "Суми",
       "maps_url": "https://maps.app.goo.gl/EH4aDCXoKnWy2BAt9",
@@ -3779,7 +3779,7 @@
       "lng": 34.78938
     },
     {
-      "id": 409,
+      "id": null,
       "address": "просп. Михайла Лушпи, 10",
       "city": "Суми",
       "maps_url": "https://maps.app.goo.gl/ScsqKLWeH6BxL4PA8",
@@ -3791,7 +3791,7 @@
       "lng": 34.8240743
     },
     {
-      "id": 410,
+      "id": null,
       "address": "просп. Михайла Лушпи, 17",
       "city": "Суми",
       "maps_url": "https://maps.app.goo.gl/4kdM1UgCdh7gnvqD6",
@@ -3803,7 +3803,7 @@
       "lng": 34.8228691
     },
     {
-      "id": 411,
+      "id": null,
       "address": "просп. Михайла Лушпи, 43-1",
       "city": "Суми",
       "maps_url": "https://maps.app.goo.gl/28tVqZdx5hMTVdmZ7",
@@ -3815,7 +3815,7 @@
       "lng": 34.8306465
     },
     {
-      "id": 412,
+      "id": null,
       "address": "просп. Михайла Лушпи, 49",
       "city": "Суми",
       "maps_url": "https://maps.app.goo.gl/m6NM6NrvJB3tZH849",
@@ -3827,7 +3827,7 @@
       "lng": 34.8306958
     },
     {
-      "id": 413,
+      "id": null,
       "address": "просп. Перемоги, 105",
       "city": "Суми",
       "maps_url": "https://maps.app.goo.gl/QHXH6YgDRatr6i8W9",
@@ -3839,7 +3839,7 @@
       "lng": 34.7782898
     },
     {
-      "id": 414,
+      "id": null,
       "address": "просп. Тараса Шевченка, 24",
       "city": "Суми",
       "maps_url": "https://maps.app.goo.gl/2DywW1dXMaeEVqMw9",
@@ -3853,7 +3853,7 @@
   ],
   "Тернопіль": [
     {
-      "id": 152,
+      "id": null,
       "address": "вул. Київська, 11-Б",
       "city": "Тернопіль",
       "maps_url": "https://maps.app.goo.gl/3mivyh9jFFBncUcSA",
@@ -3865,7 +3865,7 @@
       "lng": 25.6447405
     },
     {
-      "id": 153,
+      "id": null,
       "address": "вул. Київська, 9А",
       "city": "Тернопіль",
       "maps_url": "https://maps.app.goo.gl/zn3bj3zU2cZn8LkUA",
@@ -3877,7 +3877,7 @@
       "lng": 25.6433489
     },
     {
-      "id": 154,
+      "id": null,
       "address": "вул. Князя Острозького, 12,",
       "city": "Тернопіль",
       "maps_url": "https://maps.app.goo.gl/jTnByyqes1n2ySGq5",
@@ -3889,7 +3889,7 @@
       "lng": 25.5945449
     },
     {
-      "id": 155,
+      "id": null,
       "address": "вул. Лесі Українки, 25",
       "city": "Тернопіль",
       "maps_url": "https://maps.app.goo.gl/gJaWjrJWqr9o18aR9",
@@ -3901,7 +3901,7 @@
       "lng": 25.6272633
     },
     {
-      "id": 156,
+      "id": null,
       "address": "вул. Лесі Українки, 8",
       "city": "Тернопіль",
       "maps_url": "https://maps.app.goo.gl/cgkgSuRV875TPsy69",
@@ -3913,7 +3913,7 @@
       "lng": 25.6248697
     },
     {
-      "id": 158,
+      "id": null,
       "address": "вул. Олени Кульчицької, 15",
       "city": "Тернопіль",
       "maps_url": "https://maps.app.goo.gl/mP2rbVb6xhxT7i7t7",
@@ -3925,7 +3925,7 @@
       "lng": 25.5974544
     },
     {
-      "id": 167,
+      "id": null,
       "address": "вул. Руська, 10",
       "city": "Тернопіль",
       "maps_url": "https://maps.app.goo.gl/hqsxVhHqoAaGaJ7T7",
@@ -3937,7 +3937,7 @@
       "lng": 25.58723615
     },
     {
-      "id": 159,
+      "id": null,
       "address": "вул. Слівенська, 70",
       "city": "Тернопіль",
       "maps_url": "https://maps.app.goo.gl/v6tEMyhbJ5SKqrLV6",
@@ -3949,7 +3949,7 @@
       "lng": 25.6213546
     },
     {
-      "id": 160,
+      "id": null,
       "address": "вул. Тарнавського, 38",
       "city": "Тернопіль",
       "maps_url": "https://maps.app.goo.gl/FJP2Zan2wgrht5LY8",
@@ -3961,7 +3961,7 @@
       "lng": 25.6398886
     },
     {
-      "id": 161,
+      "id": null,
       "address": "вул. Торговиця, 11",
       "city": "Тернопіль",
       "maps_url": "https://maps.app.goo.gl/NhQ6ALJk1QrjWE9u5",
@@ -3973,7 +3973,7 @@
       "lng": 25.5916778
     },
     {
-      "id": 162,
+      "id": null,
       "address": "вул. Торговиця, 9",
       "city": "Тернопіль",
       "maps_url": "https://maps.app.goo.gl/A3oYr8qrCfDhhaHUA",
@@ -3985,7 +3985,7 @@
       "lng": 25.5923452
     },
     {
-      "id": 163,
+      "id": null,
       "address": "вул. Шептицького, 2 (2 поверх)",
       "city": "Тернопіль",
       "maps_url": "https://maps.app.goo.gl/4MqVknpAUkJYWzSW7",
@@ -3997,7 +3997,7 @@
       "lng": 25.594601
     },
     {
-      "id": 164,
+      "id": null,
       "address": "просп. Злуки, 1",
       "city": "Тернопіль",
       "maps_url": "https://maps.app.goo.gl/nSaZ5xHfAfxDTj2h8",
@@ -4009,7 +4009,7 @@
       "lng": 25.612187
     },
     {
-      "id": 165,
+      "id": null,
       "address": "просп. Степана Бандери, 70",
       "city": "Тернопіль",
       "maps_url": "https://maps.app.goo.gl/RS84irtqA8GTFpPP9",
@@ -4023,7 +4023,7 @@
   ],
   "Ужгород": [
     {
-      "id": 351,
+      "id": null,
       "address": "вул. Фединця, 23",
       "city": "Ужгород",
       "maps_url": "https://maps.app.goo.gl/rEWJquWX39yudhLs8",
@@ -4035,7 +4035,7 @@
       "lng": 22.299053
     },
     {
-      "id": 352,
+      "id": null,
       "address": "вул. Фединця, 47",
       "city": "Ужгород",
       "maps_url": "https://maps.app.goo.gl/m9i6hc4urS6MdApCA",
@@ -4047,7 +4047,7 @@
       "lng": 22.3019601
     },
     {
-      "id": 353,
+      "id": null,
       "address": "просп. Свободи, 14",
       "city": "Ужгород",
       "maps_url": "https://maps.app.goo.gl/bg1c38yAFVD4gH3p7",
@@ -4059,7 +4059,7 @@
       "lng": 22.2881552
     },
     {
-      "id": 354,
+      "id": null,
       "address": "просп. Свободи, 20",
       "city": "Ужгород",
       "maps_url": "https://maps.app.goo.gl/g9hezd7tnN7PVpmi9",
@@ -4071,7 +4071,7 @@
       "lng": 22.2888986
     },
     {
-      "id": 355,
+      "id": null,
       "address": "просп. Свободи, 7/26",
       "city": "Ужгород",
       "maps_url": "https://maps.app.goo.gl/wzLqqy1ESCwTqFBfA",
@@ -4085,7 +4085,7 @@
   ],
   "Харків": [
     {
-      "id": 225,
+      "id": null,
       "address": "вул. Академіка Павлова, 120",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/YbQDLFRxPsFaL3UD7",
@@ -4097,7 +4097,7 @@
       "lng": 36.3172331
     },
     {
-      "id": 226,
+      "id": null,
       "address": "вул. Валентинівська, 38Б, 2 поверх",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/XCRwR7AvsC6XbC177",
@@ -4109,7 +4109,7 @@
       "lng": 36.3509544
     },
     {
-      "id": 227,
+      "id": null,
       "address": "вул. Вернадського, 1",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/s3GJY9QVko5rJ1Un8",
@@ -4121,7 +4121,7 @@
       "lng": 36.2408519
     },
     {
-      "id": 228,
+      "id": null,
       "address": "вул. Вернадського, 1",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/eyUvJhNZpNRZW11C6",
@@ -4133,7 +4133,7 @@
       "lng": 36.2413927
     },
     {
-      "id": 229,
+      "id": null,
       "address": "вул. Гаврійців-Широніців, 33",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/TF4CsETxLBnWadgq7",
@@ -4145,7 +4145,7 @@
       "lng": 36.3312135
     },
     {
-      "id": 230,
+      "id": null,
       "address": "вул. Гвардійців Широнінців, 29а",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/rQgvVoqAfN3NN3kaA",
@@ -4157,7 +4157,7 @@
       "lng": 36.3306298
     },
     {
-      "id": 231,
+      "id": null,
       "address": "вул. Героїв Праці, 14",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/Tj9JKkGjSqSsm1Me6",
@@ -4169,7 +4169,7 @@
       "lng": 36.3311853
     },
     {
-      "id": 233,
+      "id": null,
       "address": "вул. Золочівська, 23",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/HwvotSjLa79juLUs7",
@@ -4181,7 +4181,7 @@
       "lng": 36.1533827
     },
     {
-      "id": 234,
+      "id": null,
       "address": "вул. Отакара Яроша, 25А, 2 поверх",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/UvejQBhish974GXK8",
@@ -4193,7 +4193,7 @@
       "lng": 36.2235727
     },
     {
-      "id": 235,
+      "id": null,
       "address": "вул. Полтавський Шлях, 123",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/57W5d1YQwRMuYzFc7",
@@ -4205,7 +4205,7 @@
       "lng": 36.1880986
     },
     {
-      "id": 236,
+      "id": null,
       "address": "вул. Полтавський шлях, 147",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/c5jGYwfF6yrsD81T9",
@@ -4217,7 +4217,7 @@
       "lng": 36.1839525
     },
     {
-      "id": 237,
+      "id": null,
       "address": "вул. Полтавський Шлях, 148/2",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/eJsnk5VnJeUXRRwY9",
@@ -4229,7 +4229,7 @@
       "lng": 36.1796826
     },
     {
-      "id": 238,
+      "id": null,
       "address": "вул. Полтавський Шлях, 150",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/ykizFTg9MPsQU9dE9",
@@ -4241,7 +4241,7 @@
       "lng": 36.1822492
     },
     {
-      "id": 239,
+      "id": null,
       "address": "вул. Полтавський Шлях, 153",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/umgC3QkLBdx66txCA",
@@ -4253,7 +4253,7 @@
       "lng": 36.1817105
     },
     {
-      "id": 240,
+      "id": null,
       "address": "вул. Полтавський шлях, 39",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/FBa8JU9C3eVXoc9E6",
@@ -4265,7 +4265,7 @@
       "lng": 36.2136799
     },
     {
-      "id": 241,
+      "id": null,
       "address": "вул. Пушкінська, 58,",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/8GbCAxJPYkCujNiNA",
@@ -4277,7 +4277,7 @@
       "lng": 36.2441618
     },
     {
-      "id": 242,
+      "id": null,
       "address": "вул. Різдвяна, 16",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/z1vP8dJYJbq2gPxZA",
@@ -4289,7 +4289,7 @@
       "lng": 36.2228578
     },
     {
-      "id": 243,
+      "id": null,
       "address": "вул. Різдвяна, 21",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/9pGD2CGwmxWw9yrr6",
@@ -4301,7 +4301,7 @@
       "lng": 36.2227615
     },
     {
-      "id": 244,
+      "id": null,
       "address": "вул. Салтівське шосе, 248а",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/BeBCKE9XK7VTCwwN6",
@@ -4313,7 +4313,7 @@
       "lng": 36.3512112
     },
     {
-      "id": 245,
+      "id": null,
       "address": "вул. Свинаренка, 18",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/PfNqcrNLgs2sV8AM9",
@@ -4325,7 +4325,7 @@
       "lng": 36.1626197
     },
     {
-      "id": 246,
+      "id": null,
       "address": "вул. Северина Потоцького, 15",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/B5qhx3PHZAN8TD6YA",
@@ -4337,7 +4337,7 @@
       "lng": 36.3636516
     },
     {
-      "id": 247,
+      "id": null,
       "address": "вул. Сергія Грицевця, 31",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/PCT4VjRUz2JbH3zG9",
@@ -4349,7 +4349,7 @@
       "lng": 36.4085311
     },
     {
-      "id": 248,
+      "id": null,
       "address": "вул. Стадіонний проїзд, 21",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/rXSKTm4nyEeP4pbP6",
@@ -4361,7 +4361,7 @@
       "lng": 36.3293963
     },
     {
-      "id": 249,
+      "id": null,
       "address": "вул. Суздальські Ряди, 12/3",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/Px316ck6bZPPY1Cd8",
@@ -4373,7 +4373,7 @@
       "lng": 36.2245842
     },
     {
-      "id": 250,
+      "id": null,
       "address": "вул. Сумська, 49",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/KHjP88vFLLNnQPF36",
@@ -4385,7 +4385,7 @@
       "lng": 36.2371492
     },
     {
-      "id": 251,
+      "id": null,
       "address": "вул. Танкопія, 14a",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/DV1nLaeETDDQjeGa8",
@@ -4397,7 +4397,7 @@
       "lng": 36.3134424
     },
     {
-      "id": 232,
+      "id": null,
       "address": "вул. Євгена Котляра, 8/10В",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/JgtnrK2oJQQ9u6BU7",
@@ -4409,7 +4409,7 @@
       "lng": 36.2082268
     },
     {
-      "id": 252,
+      "id": null,
       "address": "майдан Захисників України, 4",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/jaZmt4S1jKXWzvi88",
@@ -4421,7 +4421,7 @@
       "lng": 36.263008
     },
     {
-      "id": 253,
+      "id": null,
       "address": "площа Захисників України, 16",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/ksSuh4PUqFnNBGpA9",
@@ -4433,7 +4433,7 @@
       "lng": 36.263008
     },
     {
-      "id": 254,
+      "id": null,
       "address": "площа Захисників України, 7/8",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/Pai6YMsJ2DWcExzn7",
@@ -4445,7 +4445,7 @@
       "lng": 36.2593649
     },
     {
-      "id": 255,
+      "id": null,
       "address": "провул. Грабовського, 9",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/Xh8jfurTfQyMz524A",
@@ -4457,7 +4457,7 @@
       "lng": 36.23081
     },
     {
-      "id": 256,
+      "id": null,
       "address": "просп. Гагаріна, 20",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/CyLotFcVmotRsYp76",
@@ -4469,7 +4469,7 @@
       "lng": 36.2465256
     },
     {
-      "id": 257,
+      "id": null,
       "address": "просп. Гагаріна, 38Б",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/TgGWxcbkzYeJLW357",
@@ -4481,7 +4481,7 @@
       "lng": 36.248708
     },
     {
-      "id": 258,
+      "id": null,
       "address": "просп. Гагаріна, 41/2",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/9jGXkv8FVWkV7w5s9",
@@ -4493,7 +4493,7 @@
       "lng": 36.2541305
     },
     {
-      "id": 259,
+      "id": null,
       "address": "просп. Гагаріна, 72",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/uZJ6rWjNF2qYpsHk9",
@@ -4505,7 +4505,7 @@
       "lng": 36.254832
     },
     {
-      "id": 260,
+      "id": null,
       "address": "просп. Героїв Сталінграда, 175",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/wEh3DfcJ6iKHK9Yc6",
@@ -4517,7 +4517,7 @@
       "lng": 36.3174556
     },
     {
-      "id": 261,
+      "id": null,
       "address": "просп. Героїв Сталінграду, 173",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/Pict2eNhbxs27bSd9",
@@ -4529,7 +4529,7 @@
       "lng": 36.3171306
     },
     {
-      "id": 262,
+      "id": null,
       "address": "просп. Героїв Харкова, 137",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/R3NKG67WC1RHHKao7",
@@ -4541,7 +4541,7 @@
       "lng": 36.2684691
     },
     {
-      "id": 264,
+      "id": null,
       "address": "просп. Науки, 36",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/BqyrNZ2QkCjnFrv76",
@@ -4553,7 +4553,7 @@
       "lng": 36.224773
     },
     {
-      "id": 265,
+      "id": null,
       "address": "просп. Науки, 43",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/zC2BHoKnT9CYoLQ17",
@@ -4565,7 +4565,7 @@
       "lng": 36.2200554
     },
     {
-      "id": 266,
+      "id": null,
       "address": "просп. Олександрівський, 113",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/xefqzAD5scp6YmN99",
@@ -4577,7 +4577,7 @@
       "lng": 36.3818381
     },
     {
-      "id": 267,
+      "id": null,
       "address": "просп. Олександрівський, 99",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/k1ypeLfAqVwWGqRQ6",
@@ -4589,7 +4589,7 @@
       "lng": 36.3758326
     },
     {
-      "id": 268,
+      "id": null,
       "address": "просп. Перемоги, 62",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/DGyg3HapbNYJh2SP6",
@@ -4601,7 +4601,7 @@
       "lng": 36.2031897
     },
     {
-      "id": 269,
+      "id": null,
       "address": "просп. Перемоги, 64А",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/bMu5o4LyKR2LY9SJ6",
@@ -4613,7 +4613,7 @@
       "lng": 36.2063384
     },
     {
-      "id": 270,
+      "id": null,
       "address": "просп. Перемоги, 70Б",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/RuitEiVirPSVe56B8",
@@ -4625,7 +4625,7 @@
       "lng": 36.2093179
     },
     {
-      "id": 271,
+      "id": null,
       "address": "просп. Тракторобудівників, 2/4",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/gZKmeSr175CduGfp8",
@@ -4637,7 +4637,7 @@
       "lng": 36.3438434
     },
     {
-      "id": 272,
+      "id": null,
       "address": "просп. Ювілейний, 57А",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/eSwbC7zmFv77w6CV7",
@@ -4649,7 +4649,7 @@
       "lng": 36.3418384
     },
     {
-      "id": 273,
+      "id": null,
       "address": "просп. Ювілейний, 63Д",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/nG8icJSC6PxERPMQ6",
@@ -4661,7 +4661,7 @@
       "lng": 36.3491711
     },
     {
-      "id": 274,
+      "id": null,
       "address": "просп. Ювілейний, 98А, 2 поверх",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/2F6YCSEMUCBJvBXe7",
@@ -4673,7 +4673,7 @@
       "lng": 36.360192
     },
     {
-      "id": 263,
+      "id": null,
       "address": "просп. Індустріальний, 2",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/hdjgEcK8PD8SS6ws8",
@@ -4685,7 +4685,7 @@
       "lng": 36.3811368
     },
     {
-      "id": 275,
+      "id": null,
       "address": "Стадіонний проїзд, 3",
       "city": "Харків",
       "maps_url": "https://maps.app.goo.gl/SqknBzTSL7G9nA7u5",
@@ -4699,7 +4699,7 @@
   ],
   "Херсон": [
     {
-      "id": 442,
+      "id": null,
       "address": "бульв. Мирний, 3",
       "city": "Херсон",
       "maps_url": "https://maps.app.goo.gl/1DqK3ctu3fJRSwpd6",
@@ -4711,7 +4711,7 @@
       "lng": 32.6131556
     },
     {
-      "id": 443,
+      "id": null,
       "address": "вул.  Іллюши Кулика, 114Ж",
       "city": "Херсон",
       "maps_url": "https://maps.app.goo.gl/fmCiq4eSHzwaNm2D6",
@@ -4723,7 +4723,7 @@
       "lng": 32.6375645
     },
     {
-      "id": 444,
+      "id": null,
       "address": "вул. 49-ї Гвардійської Дивізії",
       "city": "Херсон",
       "maps_url": "https://maps.app.goo.gl/yvPNbHuWeqmFzj7L8",
@@ -4735,7 +4735,7 @@
       "lng": 32.6188856
     },
     {
-      "id": 445,
+      "id": null,
       "address": "вул. 49-ї Гвардійської Дивізії, 22а",
       "city": "Херсон",
       "maps_url": "https://maps.app.goo.gl/H93uArB7c6Rf58j37",
@@ -4747,7 +4747,7 @@
       "lng": 32.6173174
     },
     {
-      "id": 446,
+      "id": null,
       "address": "вул. Гвардійська, 138",
       "city": "Херсон",
       "maps_url": "https://maps.app.goo.gl/4zKzzGhGWiAerVSF7",
@@ -4759,7 +4759,7 @@
       "lng": 32.7400103
     },
     {
-      "id": 448,
+      "id": null,
       "address": "вул. Лавреньова, 17",
       "city": "Херсон",
       "maps_url": "https://maps.app.goo.gl/AmKXA6Wkv4T6cgsJ9",
@@ -4771,7 +4771,7 @@
       "lng": 32.5620587
     },
     {
-      "id": 449,
+      "id": null,
       "address": "вул. Маяковського, 16",
       "city": "Херсон",
       "maps_url": "https://maps.app.goo.gl/N18eLpW1tnLxQTPw7",
@@ -4783,7 +4783,7 @@
       "lng": 32.6094778
     },
     {
-      "id": 450,
+      "id": null,
       "address": "вул. Маяковського, 22",
       "city": "Херсон",
       "maps_url": "https://maps.app.goo.gl/zTa1BVofgJBw7iSQ9",
@@ -4795,7 +4795,7 @@
       "lng": 32.6085018
     },
     {
-      "id": 451,
+      "id": null,
       "address": "вул. Маяковського, 7",
       "city": "Херсон",
       "maps_url": "https://maps.app.goo.gl/E7T2gFhv1bLjRQxu9",
@@ -4807,7 +4807,7 @@
       "lng": 32.6087872
     },
     {
-      "id": 452,
+      "id": null,
       "address": "вул. Патона, 12",
       "city": "Херсон",
       "maps_url": "https://maps.app.goo.gl/iDcJtw13YBPxv1zu7",
@@ -4819,7 +4819,7 @@
       "lng": 32.5824039
     },
     {
-      "id": 453,
+      "id": null,
       "address": "вул. Перекопська, 168А",
       "city": "Херсон",
       "maps_url": "https://maps.app.goo.gl/ffuAaHZcUSAB58fCA",
@@ -4831,7 +4831,7 @@
       "lng": 32.6603469
     },
     {
-      "id": 454,
+      "id": null,
       "address": "вул. Рішельєвська, 38",
       "city": "Херсон",
       "maps_url": "https://maps.app.goo.gl/DP9TTBXQNxuGoQPPA",
@@ -4843,7 +4843,7 @@
       "lng": 32.6090506
     },
     {
-      "id": 455,
+      "id": null,
       "address": "вул. Стрітенська, 11Б",
       "city": "Херсон",
       "maps_url": "https://maps.app.goo.gl/mLiQRPySuqjFqvCM9",
@@ -4855,7 +4855,7 @@
       "lng": 32.5878628
     },
     {
-      "id": 456,
+      "id": null,
       "address": "вул. Університетська, 157",
       "city": "Херсон",
       "maps_url": "https://maps.app.goo.gl/87s3JbPefNC2Jhpt8",
@@ -4867,7 +4867,7 @@
       "lng": 32.6456037
     },
     {
-      "id": 457,
+      "id": null,
       "address": "вул. Університетська, 161",
       "city": "Херсон",
       "maps_url": "https://maps.app.goo.gl/E6yMR1Z9jkQrthQH8",
@@ -4879,7 +4879,7 @@
       "lng": 32.6484469
     },
     {
-      "id": 447,
+      "id": null,
       "address": "вул. Іллюши Кулика, 33-Б",
       "city": "Херсон",
       "maps_url": "https://maps.app.goo.gl/w6nt71Y2ARypEzih8",
@@ -4891,7 +4891,7 @@
       "lng": 32.6126594
     },
     {
-      "id": 458,
+      "id": null,
       "address": "просп. 200-річчя Херсона, 9",
       "city": "Херсон",
       "maps_url": "https://maps.app.goo.gl/vrTJxpXV9DFQFsZU6",
@@ -4903,7 +4903,7 @@
       "lng": 32.6028886
     },
     {
-      "id": 459,
+      "id": null,
       "address": "просп. Будівельників, 19",
       "city": "Херсон",
       "maps_url": "https://maps.app.goo.gl/jZavzSpuCNsRuWG89",
@@ -4915,7 +4915,7 @@
       "lng": 32.5637477
     },
     {
-      "id": 460,
+      "id": null,
       "address": "просп. Святих Кирила і Мефодія, 9",
       "city": "Херсон",
       "maps_url": "https://maps.app.goo.gl/7L421XLjpRgBzK488",
@@ -4927,7 +4927,7 @@
       "lng": 32.5592595
     },
     {
-      "id": 461,
+      "id": null,
       "address": "просп. Ушакова, 57",
       "city": "Херсон",
       "maps_url": "https://maps.app.goo.gl/TyiF98yUtTsGLV5g9",
@@ -4939,7 +4939,7 @@
       "lng": 32.6114179
     },
     {
-      "id": 462,
+      "id": null,
       "address": "шосе Миколаївське, 15",
       "city": "Херсон",
       "maps_url": "https://maps.app.goo.gl/JTeXmMs4prJxsF28A",
@@ -4951,7 +4951,7 @@
       "lng": 32.597494
     },
     {
-      "id": 463,
+      "id": null,
       "address": "шосе Миколаївське, 2",
       "city": "Херсон",
       "maps_url": "https://maps.app.goo.gl/8Z673rsJ9wmqFTtx9",
@@ -4965,7 +4965,7 @@
   ],
   "Хмельницький": [
     {
-      "id": 339,
+      "id": null,
       "address": "вул. Кам'янецька, 11/24",
       "city": "Хмельницький",
       "maps_url": "https://maps.app.goo.gl/LawQBmuJs3g6iazy6",
@@ -4977,7 +4977,7 @@
       "lng": 26.9805556
     },
     {
-      "id": 340,
+      "id": null,
       "address": "вул. Кам'янецька, 48",
       "city": "Хмельницький",
       "maps_url": "https://maps.app.goo.gl/MT6zivTvn5V25cG36",
@@ -4989,7 +4989,7 @@
       "lng": 26.9788099
     },
     {
-      "id": 341,
+      "id": null,
       "address": "вул. Народної Волі, 1",
       "city": "Хмельницький",
       "maps_url": "https://maps.app.goo.gl/i515pdNrGTiQMegCA",
@@ -5001,7 +5001,7 @@
       "lng": 27.0520557
     },
     {
-      "id": 342,
+      "id": null,
       "address": "вул. Нижня Берегова, 42",
       "city": "Хмельницький",
       "maps_url": "https://maps.app.goo.gl/97pqopccfPVyd8SWA",
@@ -5013,7 +5013,7 @@
       "lng": 26.9831111
     },
     {
-      "id": 343,
+      "id": null,
       "address": "вул. Панаса Мирного, 2",
       "city": "Хмельницький",
       "maps_url": "https://maps.app.goo.gl/PC5y1WHmZ7Qtv4fa8",
@@ -5025,7 +5025,7 @@
       "lng": 27.0012004
     },
     {
-      "id": 344,
+      "id": null,
       "address": "вул. Панаса Мирного, 26",
       "city": "Хмельницький",
       "maps_url": "https://maps.app.goo.gl/FguNZLy1puotowDx6",
@@ -5037,7 +5037,7 @@
       "lng": 27.0088597
     },
     {
-      "id": 345,
+      "id": null,
       "address": "вул. Панаса Мирного, 26",
       "city": "Хмельницький",
       "maps_url": "https://maps.app.goo.gl/5hwa29A4JYBfzQbi8",
@@ -5049,7 +5049,7 @@
       "lng": 27.0087785
     },
     {
-      "id": 346,
+      "id": null,
       "address": "вул. Проскурівська, 86",
       "city": "Хмельницький",
       "maps_url": "https://maps.app.goo.gl/hh7fLE1TBSj8TzC19",
@@ -5061,7 +5061,7 @@
       "lng": 27.0072947
     },
     {
-      "id": 472,
+      "id": null,
       "address": "вул. Соборна, 12а",
       "city": "Хмельницький",
       "maps_url": "https://maps.app.goo.gl/9vguLwacj2ph9cXp8",
@@ -5073,7 +5073,7 @@
       "lng": 26.98181484
     },
     {
-      "id": 347,
+      "id": null,
       "address": "вул. Соборна, 13-А",
       "city": "Хмельницький",
       "maps_url": "https://maps.app.goo.gl/QFf2PchWfkJ9BkZX6",
@@ -5085,7 +5085,7 @@
       "lng": 26.9827265
     },
     {
-      "id": 348,
+      "id": null,
       "address": "вул. Староміська, 2",
       "city": "Хмельницький",
       "maps_url": "https://maps.app.goo.gl/7Ljk5QuFf8oFj91m6",
@@ -5097,7 +5097,7 @@
       "lng": 26.9817255
     },
     {
-      "id": 349,
+      "id": null,
       "address": "вул. Шевченка, 2",
       "city": "Хмельницький",
       "maps_url": "https://maps.app.goo.gl/pn52BHNfbsgzvuvr7",
@@ -5109,7 +5109,7 @@
       "lng": 26.9959034
     },
     {
-      "id": 350,
+      "id": null,
       "address": "вул. Шевченка, 34-А",
       "city": "Хмельницький",
       "maps_url": "https://maps.app.goo.gl/3hx5S5w5Ruj2ktKQA",
@@ -5121,7 +5121,7 @@
       "lng": 26.9962177
     },
     {
-      "id": 466,
+      "id": null,
       "address": "вул. Шевченка, 70/1",
       "city": "Хмельницький",
       "maps_url": "https://maps.app.goo.gl/HxqXZjmLc4w1JNScA?g_st=ic",
@@ -5135,7 +5135,7 @@
   ],
   "Черкаси": [
     {
-      "id": 373,
+      "id": null,
       "address": "бульв. Шевченка, 145",
       "city": "Черкаси",
       "maps_url": "https://maps.app.goo.gl/2nkcRQb9Ree954XB7",
@@ -5147,7 +5147,7 @@
       "lng": 32.0520625
     },
     {
-      "id": 374,
+      "id": null,
       "address": "бульв. Шевченка, 209",
       "city": "Черкаси",
       "maps_url": "https://maps.app.goo.gl/1YwASCqHvv979CQLA",
@@ -5159,7 +5159,7 @@
       "lng": 32.0666742
     },
     {
-      "id": 375,
+      "id": null,
       "address": "бульв. Шевченка, 367",
       "city": "Черкаси",
       "maps_url": "https://maps.app.goo.gl/cizwQ4r6nA8JpmuB7",
@@ -5171,7 +5171,7 @@
       "lng": 32.092283
     },
     {
-      "id": 376,
+      "id": null,
       "address": "бульв. Шевченка, 470",
       "city": "Черкаси",
       "maps_url": "https://maps.app.goo.gl/wYacWBfpXxnTViyB7",
@@ -5183,7 +5183,7 @@
       "lng": 32.0998049
     },
     {
-      "id": 377,
+      "id": null,
       "address": "вул. Благовісна, 399",
       "city": "Черкаси",
       "maps_url": "https://maps.app.goo.gl/LmKfm2oBYv1hBjS7A",
@@ -5195,7 +5195,7 @@
       "lng": 32.0799534
     },
     {
-      "id": 378,
+      "id": null,
       "address": "вул. Волкова, 34",
       "city": "Черкаси",
       "maps_url": "https://maps.app.goo.gl/SrLxufWsn2BUmyM29",
@@ -5207,7 +5207,7 @@
       "lng": 32.0897563
     },
     {
-      "id": 379,
+      "id": null,
       "address": "вул. Добровольського, 5/3",
       "city": "Черкаси",
       "maps_url": "https://maps.app.goo.gl/E4HZJxFS5txzGJfB8",
@@ -5219,7 +5219,7 @@
       "lng": 32.1028039
     },
     {
-      "id": 380,
+      "id": null,
       "address": "вул. Смілянська, 46",
       "city": "Черкаси",
       "maps_url": "https://maps.app.goo.gl/sAT28kqukkf9WPtz5",
@@ -5233,7 +5233,7 @@
   ],
   "Чернівці": [
     {
-      "id": 298,
+      "id": null,
       "address": "вул. Воробкевича, 1А",
       "city": "Чернівці",
       "maps_url": "https://maps.app.goo.gl/S278WTzVajh33jYt6",
@@ -5245,7 +5245,7 @@
       "lng": 25.9429368
     },
     {
-      "id": 299,
+      "id": null,
       "address": "вул. Героїв Майдану, 54",
       "city": "Чернівці",
       "maps_url": "https://maps.app.goo.gl/R5xwgvAb8PX4Bjvy8",
@@ -5257,7 +5257,7 @@
       "lng": 25.9322308
     },
     {
-      "id": 300,
+      "id": null,
       "address": "вул. Головна, 200",
       "city": "Чернівці",
       "maps_url": "https://maps.app.goo.gl/zj5Gd4jMyKufaYT2A",
@@ -5269,7 +5269,7 @@
       "lng": 25.9535832
     },
     {
-      "id": 301,
+      "id": null,
       "address": "вул. Головна, 217",
       "city": "Чернівці",
       "maps_url": "https://maps.app.goo.gl/BxU9rANiWHEQyngAA",
@@ -5281,7 +5281,7 @@
       "lng": 25.9513452
     },
     {
-      "id": 302,
+      "id": null,
       "address": "вул. Комарова, 27-29",
       "city": "Чернівці",
       "maps_url": "https://maps.app.goo.gl/trCz6ENu1KtSeARQ9",
@@ -5293,7 +5293,7 @@
       "lng": 25.9325928
     },
     {
-      "id": 303,
+      "id": null,
       "address": "вул. Комарова, 31",
       "city": "Чернівці",
       "maps_url": "https://maps.app.goo.gl/yjQpAbZbL7abfuEk8",
@@ -5305,7 +5305,7 @@
       "lng": 25.9312866
     },
     {
-      "id": 304,
+      "id": null,
       "address": "вул. Миколайчука, 9,",
       "city": "Чернівці",
       "maps_url": "https://maps.app.goo.gl/qsBNamih7dVHzyCe9",
@@ -5317,7 +5317,7 @@
       "lng": 25.9462409
     },
     {
-      "id": 305,
+      "id": null,
       "address": "вул. Небесної сотні, 14",
       "city": "Чернівці",
       "maps_url": "https://maps.app.goo.gl/Qg9SmPKe3VpMnNB36",
@@ -5329,7 +5329,7 @@
       "lng": 25.938828
     },
     {
-      "id": 306,
+      "id": null,
       "address": "вул. Шолом-Алейхема, 2",
       "city": "Чернівці",
       "maps_url": "https://maps.app.goo.gl/mxpvYWdfeYskFCwD6",
@@ -5341,7 +5341,7 @@
       "lng": 25.9371606
     },
     {
-      "id": 307,
+      "id": null,
       "address": "просп. Незалежності, 111,",
       "city": "Чернівці",
       "maps_url": "https://maps.app.goo.gl/dH1S7icsuqmui2jf9",
@@ -5355,7 +5355,7 @@
   ],
   "Чернігів": [
     {
-      "id": 389,
+      "id": null,
       "address": "вул. Княжа, 26",
       "city": "Чернігів",
       "maps_url": "https://maps.app.goo.gl/AhLXebpB4n3intsH7",
@@ -5367,7 +5367,7 @@
       "lng": 31.2933665
     },
     {
-      "id": 390,
+      "id": null,
       "address": "вул. Рокосовського, 62",
       "city": "Чернігів",
       "maps_url": "https://maps.app.goo.gl/4g4uzGtSxZaFcM1F9",
@@ -5379,7 +5379,7 @@
       "lng": 31.3139209
     },
     {
-      "id": 391,
+      "id": null,
       "address": "просп. Левка Лукʼяненка, 16А",
       "city": "Чернігів",
       "maps_url": "https://maps.app.goo.gl/EMDs7BCkd5PcvNudA",
@@ -5391,7 +5391,7 @@
       "lng": 31.3251371
     },
     {
-      "id": 392,
+      "id": null,
       "address": "просп. Левка Лукʼяненка, 33",
       "city": "Чернігів",
       "maps_url": "https://maps.app.goo.gl/NaZa9yc52TizZe8A7",
@@ -5403,7 +5403,7 @@
       "lng": 31.3272119
     },
     {
-      "id": 393,
+      "id": null,
       "address": "просп. Миру, 207А",
       "city": "Чернігів",
       "maps_url": "https://maps.app.goo.gl/DMYgjurGLPbNqLmCA",
@@ -5415,7 +5415,7 @@
       "lng": 31.2761575
     },
     {
-      "id": 394,
+      "id": null,
       "address": "просп. Перемоги, 102",
       "city": "Чернігів",
       "maps_url": "https://maps.app.goo.gl/gLDBp7fUUWJ8YXtE8",
@@ -5427,7 +5427,7 @@
       "lng": 31.299012
     },
     {
-      "id": 395,
+      "id": null,
       "address": "просп. Перемоги, 73",
       "city": "Чернігів",
       "maps_url": "https://maps.app.goo.gl/DxainWq49UBJnDD99",
@@ -5439,7 +5439,7 @@
       "lng": 31.2915583
     },
     {
-      "id": 396,
+      "id": null,
       "address": "просп. Перемоги, 9",
       "city": "Чернігів",
       "maps_url": "https://maps.app.goo.gl/7DTAePfgZ64EcSST9",
@@ -5451,7 +5451,7 @@
       "lng": 31.2705806
     },
     {
-      "id": 397,
+      "id": null,
       "address": "проспект Левка Лук'яненка, 42А",
       "city": "Чернігів",
       "maps_url": "https://maps.app.goo.gl/ZdwjypjiMBeEMVSq7",
@@ -5465,7 +5465,7 @@
   ],
   "Івано-Франківськ": [
     {
-      "id": 78,
+      "id": null,
       "address": "вул. Андрія Мельника, 2",
       "city": "Івано-Франківськ",
       "maps_url": "https://maps.app.goo.gl/Kfavc38jfNLuxXGs9",
@@ -5477,7 +5477,7 @@
       "lng": 24.7149
     },
     {
-      "id": 471,
+      "id": null,
       "address": "вул. Василя Симоненка, 24б",
       "city": "Івано-Франківськ",
       "maps_url": "https://maps.app.goo.gl/ZX2tomga6NK9Ub3F7",
@@ -5489,7 +5489,7 @@
       "lng": 24.75035134
     },
     {
-      "id": 470,
+      "id": null,
       "address": "вул. Василя Стуса, 28",
       "city": "Івано-Франківськ",
       "maps_url": "https://maps.app.goo.gl/3LCFad9vQEo3adRC8",
@@ -5501,7 +5501,7 @@
       "lng": 24.7484509
     },
     {
-      "id": 79,
+      "id": null,
       "address": "вул. Галицька, 45-47",
       "city": "Івано-Франківськ",
       "maps_url": "https://maps.app.goo.gl/JMz5XwXnE228eeQM7",
@@ -5513,7 +5513,7 @@
       "lng": 24.7095676
     },
     {
-      "id": 80,
+      "id": null,
       "address": "вул. Заклинських, 59",
       "city": "Івано-Франківськ",
       "maps_url": "https://maps.app.goo.gl/ebqHqfXh2w9eLPt88",
@@ -5525,7 +5525,7 @@
       "lng": 24.7090834
     },
     {
-      "id": 82,
+      "id": null,
       "address": "вул. Любомира Гузара, 49",
       "city": "Івано-Франківськ",
       "maps_url": "https://maps.app.goo.gl/5XdnP2dx96xSaHPF9",
@@ -5537,7 +5537,7 @@
       "lng": 24.7084751
     },
     {
-      "id": 83,
+      "id": null,
       "address": "вул. Пулюя, 9",
       "city": "Івано-Франківськ",
       "maps_url": "https://maps.app.goo.gl/7MjzQEGJMtXz68889",
@@ -5549,7 +5549,7 @@
       "lng": 24.7030193
     },
     {
-      "id": 84,
+      "id": null,
       "address": "вул. Січових стрільців, 16",
       "city": "Івано-Франківськ",
       "maps_url": "https://maps.app.goo.gl/bz5XSHa4azV9bq4n7",
@@ -5561,7 +5561,7 @@
       "lng": 24.707332
     },
     {
-      "id": 85,
+      "id": null,
       "address": "вул. Січових стрільців, 23",
       "city": "Івано-Франківськ",
       "maps_url": "https://maps.app.goo.gl/9FeuuQQKHtVvqLtMA",
@@ -5573,7 +5573,7 @@
       "lng": 24.7106428
     },
     {
-      "id": 86,
+      "id": null,
       "address": "вул. Тролейбусна, 4",
       "city": "Івано-Франківськ",
       "maps_url": "https://maps.app.goo.gl/n1T1cg4zLjaN3k5g9",
