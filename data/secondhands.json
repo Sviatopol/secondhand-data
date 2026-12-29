@@ -1297,7 +1297,7 @@
       "maps_url": "https://maps.app.goo.gl/t35e5A43oDtouXKH9",
       "update_day": "Понеділок",
       "update_note": "раз на пʼять тижнів",
-      "network": null,
+      "network": "Humana",
       "lux_day": null,
       "lat": 50.4572112,
       "lng": 30.3628886
@@ -2486,18 +2486,6 @@
     },
     {
       "id": null,
-      "address": "вул. Симона Петлюри, 3",
-      "city": "Львів",
-      "maps_url": "https://maps.app.goo.gl/KtJVKSAqHEvj1NTq5",
-      "update_day": "Вівторок",
-      "update_note": null,
-      "network": null,
-      "lux_day": null,
-      "lat": 49.8229959,
-      "lng": 23.9791039
-    },
-    {
-      "id": null,
       "address": "вул. Сихівська, 18",
       "city": "Львів",
       "maps_url": "https://maps.app.goo.gl/DHtjxTVYVMvYFgtT7?g_st=ac",
@@ -2531,18 +2519,6 @@
       "lux_day": null,
       "lat": 49.8384346,
       "lng": 24.0232014
-    },
-    {
-      "id": null,
-      "address": "вул. Смаль-Стоцького, 1",
-      "city": "Львів",
-      "maps_url": "https://goo.gl/maps/VBzsbVEkUwsJY22QA",
-      "update_day": "Середа",
-      "update_note": null,
-      "network": null,
-      "lux_day": null,
-      "lat": 49.8344049,
-      "lng": 23.995041
     },
     {
       "id": null,
